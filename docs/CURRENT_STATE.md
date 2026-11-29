@@ -8,7 +8,7 @@ Demonstration: hypothetical $10,000 book, two invented instruments, fixed signal
 
 Provider/cache verification uses simulated callbacks, not real Claude/OpenAI output. Upstream calls are not yet routed through the cost ledger. Research API access and actual billing have not been exercised. Local approvals are operator records, not authenticated signatures.
 
-Verification: 109 tests pass on macOS 27.0 arm64 / Python 3.12.5 (2026-11-28): 28 control/integration, 63 snapshot, 18 on extracts of real responses (one is skipped where the full retained responses are absent). Setup and demo succeeded on the same machine. Windows is untested.
+Verification: 162 tests pass on macOS 27.0 arm64 / Python 3.12.5 (2026-11-28): 28 control/integration, 63 snapshot, 18 on real-response extracts, 53 screen. Two compare against the full retained responses and are skipped where those are absent. Setup and demo succeeded on the same machine. Windows is untested.
 
 Real-data check: Microsoft and Apple `Assets` and `NetIncomeLoss` snapshots (491 and 489 values) retained on 2026-11-29 UTC reconstruct from raw bytes; every value matches its raw row; as-of selection matches an independent calculation at every filing-date boundary. No parser mismatch found. Not compared with the filing documents. Details in `EVALUATION.md`.
 
@@ -26,8 +26,22 @@ Snapshot limitations:
 - Each snapshot is compared with its own raw bytes only; changes between retrievals are preserved but not reported.
 - Full responses and snapshots live only under ignored `runs/`; hashes do not prove origin and local files can be rewritten.
 
-Financial screen: specified in `docs/FINANCIAL_SCREEN_SPEC.md` (version 0.1, draft for owner review, 2026-11-28). Not implemented. Its worked examples are computed from raw rows and not yet checked against filing documents.
+Financial screen (`screen.py`, `screen_report.py`; spec 0.2 in `docs/FINANCIAL_SCREEN_SPEC.md`): offline, deterministic, Apple and Microsoft only. Annual NetIncomeLoss, asset growth and NetIncomeLoss / average Assets from 10-K and 10-K/A rows, eligibility applied before revision choice; unavailable results carry reasons; ratios require one filing reporting all inputs. At cutoff 2026-11-29T04:30Z ratios exist for 17 of 20 Apple and 14 of 19 Microsoft years. Separate from previews, approvals and the cost ledger. Reports in `examples/screen/` are provisional.
 
-Next task: owner reviews the specification and its open questions; then implement it as a separate offline module with its acceptance and failure tests (gaps listed in spec section 11). Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
+Commands:
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python screen_report.py --snapshot SNAPSHOT_HASH --as-of 2026-11-29T04:30:00+00:00 --format markdown
+```
+
+Screen gaps:
+- No result or worked example has been checked against the original filings.
+- No backup of the retained responses has been confirmed; procedure in `docs/BACKUP.md`.
+- NetIncomeLoss / average Assets mixes parent income with consolidated assets where noncontrolling interests are material; universe expansion is deferred.
+- No older consistent alternative for inconsistent inputs, and no acceptance-time tie-break (owner decisions).
+- Every historical period is flagged stale by the 15-month heuristic; use the company-level latest-period warning for freshness.
+
+Next task: owner checks examples E1–E8 against the cited filings (spec section 10, item 2), records who, when and any discrepancy in `EVALUATION.md`, and makes a backup. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
 
 No live market feed, broker, scheduler, deployed service or investment-performance evidence exists in this release. Do not use the full upstream application as if Atlas's controls apply to it.
