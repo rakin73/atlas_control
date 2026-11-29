@@ -1,6 +1,8 @@
 # Publish Atlas Research Desk for $0
 
-Prepared on 2026-11-29 for Cloudflare Pages Free. This is deployment preparation: no Cloudflare project or live site has been verified. Use the included `pages.dev` address. Keep Python report generation on the owner's computer; publish only the static React app and its two intended public SEC example reports.
+**Current deployment is Workers, not Pages:** see [the verified Workers deployment record and settings](WORKERS_DEPLOYMENT.md). The Pages instructions below describe the original alternative plan and were not used for the first published release.
+
+Prepared on 2026-11-29 as the original Cloudflare Pages Free alternative. No Pages project has been verified; the published Workers site is documented above. Use the included `pages.dev` address. Keep Python report generation on the owner's computer; publish only the static React app and its two intended public SEC example reports.
 
 ## Release first
 

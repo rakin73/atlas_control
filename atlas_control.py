@@ -7,7 +7,8 @@ import socket
 import sys
 import tempfile
 
-from control import Blocked, Journal, digest
+from control import Blocked, Journal
+from research_gateway import ProviderReply, Rates, ResearchGateway, SimulatedAdapter
 from upstream import PIN, preview
 
 
@@ -32,21 +33,26 @@ def demo(directory):
     journal.approve(proposal["id"], proposal["hash"], "SIMULATED_DEMO_OPERATOR")
     journal.commit_paper(proposal["id"], proposal["hash"])
     calls = []
-    identity = {"role": "critic", "provider": "fixture", "model": "fixed-demo-v1",
-                "prompt_version": "1", "policy_version": "atlas-synthetic-v0.2",
-                "input_hash": digest({"facts": "invented fixture; no AI inference"})}
     period = datetime.now(timezone.utc).strftime("%Y-%m")
     journal.set_budget(period, 100)
-    def worker():
+    def worker(request):
         calls.append(1)
-        return {"finding": "Synthetic demonstration response; not AI research"}, 0
-    journal.research(identity, 0, worker)
-    second = journal.research(identity, 0, worker)
+        return ProviderReply({"finding": "Synthetic demonstration response; not AI research"},
+                             request.input_tokens, 10, "fixture-demo-1")
+    gateway = ResearchGateway(journal, SimulatedAdapter("fixed-demo-v1", "1",
+                              Rates("free-fixture-1", 0, 0), worker))
+    request = {"role": "critic", "prompt": "Inspect this invented fixture.",
+               "prompt_version": "1", "policy_version": "atlas-synthetic-v0.2",
+               "cutoff": "2026-11-28T00:00:00+00:00",
+               "evidence": {"facts": "invented fixture; no AI inference"}}
+    gateway.run(**request)
+    second = gateway.run(**request)
     summary = {"mode": "SYNTHETIC_OFFLINE_DEMO", "upstream_commit": PIN,
                "unapproved_commit_blocked": True, "demo_operator": "SIMULATED_DEMO_OPERATOR",
                "book": journal.book(), "events_verified": journal.verify_events(),
                "fixture_worker_calls": len(calls), "second_request_cached": second["cached"],
                "research_cost_actual_cents": 0, "real_model_calls": 0,
+               "gateway_receipt": second["receipt"],
                "notice": "Fictional instruments, fixed signals and invented prices. This is not a return test or live paper trading."}
     output = db.with_suffix(".json")
     output.write_text(json.dumps(summary, indent=2) + "\n")
