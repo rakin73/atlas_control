@@ -90,6 +90,24 @@ Tests: **109 passed**. The 18 real-extract tests use rows copied unchanged from 
 
 Not verified: values against the filing documents or financial statements; whether SEC served these values on historical dates; other companies, concepts, units or filer types; the older paged `submissions` files; live retrieval run by the assistant.
 
+### Offline financial screen (2026-11-28)
+
+Implemented spec `atlas-screen-spec-0.2` in `screen.py` and `screen_report.py`. No change to `financials.py`, `control.py`, `policy.py`, `upstream.py`, `atlas_control.py`, `sec_source.py` or `sec_snapshot.py` (hashes compared before and after), nor to the retained store.
+
+**162 tests passed** (109 earlier, 53 new). Real-response extracts were extended with every annual-length net-income row and the boundary balances (rows unchanged, provenance recorded).
+
+Checks:
+
+- Worked examples E1–E8 reproduce.
+- A separate calculation from raw extract rows (integer and fraction arithmetic) agrees on values, availability and anchors at the instant of and one second before every annual-filing boundary.
+- Extracts and the pinned full snapshots gave identical screen results, flags and inputs at every filing boundary (140 Apple, 146 Microsoft instants; one-off script).
+- Removing all later rows leaves historical results unchanged at five cutoffs per company.
+- The pinned snapshots reproduce `examples/screen/*.json` byte for byte (test skipped without them).
+- Eleven deliberate defects (selection order, form matching, anchor, tie-break, cutoff, denominator, date alignment, staleness, rounding, overlap, coverage warning) each made tests fail, with a passing baseline before and after. A first attempt was invalid because cached bytecode contaminated its baseline; it was rerun with caching disabled.
+- Backup, verification and restore were rehearsed into a temporary folder; a modified copy was detected. No lasting backup was made.
+
+Not verified: any figure against the filing documents; any company beyond these two.
+
 ## Important remaining limitations
 
 - Financial-source ingestion is checked on retained responses for only two companies and two concepts. No source-entailment verification, real agent comparison or demonstrated investment edge.
@@ -104,4 +122,10 @@ Not verified: values against the filing documents or financial statements; wheth
 
 ## Next engineering gate
 
-A prespecified deterministic financial-screen baseline on validated official-source data should precede live multi-agent evaluation. Before any paid research, every billing path must pass through a bounded gateway with provider usage records and reconciliation. Before any real broker, authenticated owner approvals must bind the exact executable proposal, and the integration must handle changed quotes, stale evidence, partial fills and uncertain submission outcomes.
+Human verification of the deterministic financial-screen baseline against filings should precede live multi-agent evaluation. Before any paid research, every billing path must pass through a bounded gateway with provider usage records and reconciliation. Before any real broker, authenticated owner approvals must bind the exact executable proposal, and the integration must handle changed quotes, stale evidence, partial fills and uncertain submission outcomes.
+
+Independent AI-assisted review (2026-11-28): see [FINANCIAL_SCREEN_REVIEW.md](FINANCIAL_SCREEN_REVIEW.md). Linux run discovered 162 tests: 160 passed and 2 skipped because full retained responses were absent. Selected worked-example figures were cross-checked against SEC filing documents and available ratios independently recalculated. This does not fulfill the specification's human acceptance check or confirm the owner's backup. Reports remain provisional. The backup restore example now refuses an existing destination before copying.
+
+## Owner authorization for QA integration — 2026-11-29
+
+The owner requested merging the needed financial-screen implementation through PR #1. Integrate after current-QA synchronization and required CI, while retaining PROVISIONAL reports. The human filing worksheet and backup-retention confirmation remain open. This is development integration, not a completed human verification, investment-performance result, or authorization for paid research, trading or promotion to Prod. The reported same-disk recovery copy passed its manifest check, both pinned snapshot reloads and all four report comparisons; the owner still needs to confirm its location and retention.

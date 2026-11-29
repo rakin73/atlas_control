@@ -1,0 +1,3291 @@
+{
+  "as_of": "2026-11-29T04:30:00+00:00",
+  "companies": [
+    {
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "exchange": "Nasdaq",
+      "identity_observed_at": "2026-11-29T04:16:49.711682+00:00",
+      "latest_annual_period_end": "2026-09-26",
+      "observed_by_as_of": true,
+      "periods": [
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "AMENDMENT_SOURCE",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-01-26T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "90c9fb30dbf53a09f3b10e7b84c14e3f32d618c99d08a2be7a8483d20e5d5d6a",
+                  "document_id": "0001193125-10-012091",
+                  "filed_date": "2010-01-25",
+                  "form": "10-K/A",
+                  "period_end": "2007-09-29",
+                  "period_start": "2006-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-012091"
+                  ],
+                  "unit": "USD",
+                  "value": "3495000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "3495000000"
+            },
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2007-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2006-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "AMENDMENT_SOURCE",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-01-26T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "90c9fb30dbf53a09f3b10e7b84c14e3f32d618c99d08a2be7a8483d20e5d5d6a",
+                  "document_id": "0001193125-10-012091",
+                  "filed_date": "2010-01-25",
+                  "form": "10-K/A",
+                  "period_end": "2007-09-29",
+                  "period_start": "2006-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-012091"
+                  ],
+                  "unit": "USD",
+                  "value": "3495000000"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2007-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2006-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2007-09-29",
+          "period_start": "2006-10-01"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "3a878c181fe923aaaaf319945309ef3ecff925a3b2556b671caa2069fd3db178",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": "2007-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "6119000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "6119000000"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "32eca28ad42fcb7078ec4d7997cd006b9508d488b611c084a5a5ebfe20b6ec1e",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "36171000000"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2007-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "3a878c181fe923aaaaf319945309ef3ecff925a3b2556b671caa2069fd3db178",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": "2007-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "6119000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "32eca28ad42fcb7078ec4d7997cd006b9508d488b611c084a5a5ebfe20b6ec1e",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "36171000000"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2007-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2008-09-27",
+          "period_start": "2007-09-30"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5ec50be5d521f2acaa4e3a7213775cc3fbc3460bf6962090a598963a42c082d7",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": "2008-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "8235000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "8235000000"
+            },
+            {
+              "anchors": [
+                "0001193125-10-012091",
+                "0001193125-10-238044"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0ee77c8e6461f8695c308a105605086bac7c0787510f90e80629614c665d7b4f",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "47501000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "32eca28ad42fcb7078ec4d7997cd006b9508d488b611c084a5a5ebfe20b6ec1e",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "36171000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.3132343590"
+            },
+            {
+              "anchors": [
+                "0001193125-10-012091",
+                "0001193125-10-238044"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5ec50be5d521f2acaa4e3a7213775cc3fbc3460bf6962090a598963a42c082d7",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": "2008-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "8235000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0ee77c8e6461f8695c308a105605086bac7c0787510f90e80629614c665d7b4f",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "47501000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2010-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "32eca28ad42fcb7078ec4d7997cd006b9508d488b611c084a5a5ebfe20b6ec1e",
+                  "document_id": "0001193125-10-238044",
+                  "filed_date": "2010-10-27",
+                  "form": "10-K",
+                  "period_end": "2008-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-10-238044"
+                  ],
+                  "unit": "USD",
+                  "value": "36171000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1968400421"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2009-09-26",
+          "period_start": "2008-09-28"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9337d94cfcd6554aeb5f02b95d227ff2b596734097955f2be858aed64efe70ff",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": "2009-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "14013000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "14013000000"
+            },
+            {
+              "anchors": [
+                "0001193125-10-238044",
+                "0001193125-11-282113"
+              ],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0333d4a28bf6647a8278baa01884b348a6ab74cb48e097290ab29693191dee22",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "75183000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0ee77c8e6461f8695c308a105605086bac7c0787510f90e80629614c665d7b4f",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "47501000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.5827666786"
+            },
+            {
+              "anchors": [
+                "0001193125-10-238044",
+                "0001193125-11-282113"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9337d94cfcd6554aeb5f02b95d227ff2b596734097955f2be858aed64efe70ff",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": "2009-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "14013000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0333d4a28bf6647a8278baa01884b348a6ab74cb48e097290ab29693191dee22",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "75183000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0ee77c8e6461f8695c308a105605086bac7c0787510f90e80629614c665d7b4f",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2009-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "47501000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2284405464"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2010-09-25",
+          "period_start": "2009-09-27"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "b58de35cc1e44f6dd18f7b5cadd2578275cb0f9fb451c4c41b491ea559e337f8",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": "2010-09-26",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "25922000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "25922000000"
+            },
+            {
+              "anchors": [
+                "0001193125-11-282113"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e999b3042a0491869a423fcdd556e24cc683d98f32d1f04f86ce5495ae4cc533",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "116371000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0333d4a28bf6647a8278baa01884b348a6ab74cb48e097290ab29693191dee22",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "75183000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.5478366120"
+            },
+            {
+              "anchors": [
+                "0001193125-11-282113"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "b58de35cc1e44f6dd18f7b5cadd2578275cb0f9fb451c4c41b491ea559e337f8",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": "2010-09-26",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "25922000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e999b3042a0491869a423fcdd556e24cc683d98f32d1f04f86ce5495ae4cc533",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "116371000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2011-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0333d4a28bf6647a8278baa01884b348a6ab74cb48e097290ab29693191dee22",
+                  "document_id": "0001193125-11-282113",
+                  "filed_date": "2011-10-26",
+                  "form": "10-K",
+                  "period_end": "2010-09-25",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-11-282113"
+                  ],
+                  "unit": "USD",
+                  "value": "75183000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2706495296"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2011-09-24",
+          "period_start": "2010-09-26"
+        },
+        {
+          "flags": [
+            "FIFTY_THREE_WEEK_YEAR",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5109f14630e42364b5e823f6471b09747e2d32e8fa7d1b864ebc96a007fbc39d",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": "2011-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "41733000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "41733000000"
+            },
+            {
+              "anchors": [
+                "0001193125-12-444068"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "76c2e6a6fdaf01426de92f2e5a99ba8c4956b27d73c181cf237dcb76feffd867",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "176064000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e999b3042a0491869a423fcdd556e24cc683d98f32d1f04f86ce5495ae4cc533",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "116371000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.5129542584"
+            },
+            {
+              "anchors": [
+                "0001193125-12-444068"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5109f14630e42364b5e823f6471b09747e2d32e8fa7d1b864ebc96a007fbc39d",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": "2011-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "41733000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "76c2e6a6fdaf01426de92f2e5a99ba8c4956b27d73c181cf237dcb76feffd867",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "176064000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2012-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e999b3042a0491869a423fcdd556e24cc683d98f32d1f04f86ce5495ae4cc533",
+                  "document_id": "0001193125-12-444068",
+                  "filed_date": "2012-10-31",
+                  "form": "10-K",
+                  "period_end": "2011-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-12-444068"
+                  ],
+                  "unit": "USD",
+                  "value": "116371000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2854172722"
+            }
+          ],
+          "period_days": 371,
+          "period_end": "2012-09-29",
+          "period_start": "2011-09-25"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9ba2982366649a5b81fce10454640d485a747555d910b3d7699e8ae1ee41f359",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": "2012-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "37037000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "37037000000"
+            },
+            {
+              "anchors": [
+                "0001193125-13-416534"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ec89a6081e53b4babac19e2540dafa28836951ea2d8c6b94032228525f4b400b",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "207000000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "76c2e6a6fdaf01426de92f2e5a99ba8c4956b27d73c181cf237dcb76feffd867",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "176064000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1757088332"
+            },
+            {
+              "anchors": [
+                "0001193125-13-416534"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9ba2982366649a5b81fce10454640d485a747555d910b3d7699e8ae1ee41f359",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": "2012-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "37037000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ec89a6081e53b4babac19e2540dafa28836951ea2d8c6b94032228525f4b400b",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "207000000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2013-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "76c2e6a6fdaf01426de92f2e5a99ba8c4956b27d73c181cf237dcb76feffd867",
+                  "document_id": "0001193125-13-416534",
+                  "filed_date": "2013-10-30",
+                  "form": "10-K",
+                  "period_end": "2012-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-13-416534"
+                  ],
+                  "unit": "USD",
+                  "value": "176064000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1933723869"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2013-09-28",
+          "period_start": "2012-09-30"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "a6d0606d1943a04101a31279872b38d701e9330bc59c63da861eabecbb029d4c",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": "2013-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "39510000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "39510000000"
+            },
+            {
+              "anchors": [
+                "0001193125-14-383437"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "3205c4e1b09cd133b0a0ceb979ca2aabee1ef955e28e3e1f9465c7e59bece10f",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "231839000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ec89a6081e53b4babac19e2540dafa28836951ea2d8c6b94032228525f4b400b",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "207000000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1199951691"
+            },
+            {
+              "anchors": [
+                "0001193125-14-383437"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "a6d0606d1943a04101a31279872b38d701e9330bc59c63da861eabecbb029d4c",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": "2013-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "39510000000"
+                },
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "3205c4e1b09cd133b0a0ceb979ca2aabee1ef955e28e3e1f9465c7e59bece10f",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "231839000000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2014-10-28T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ec89a6081e53b4babac19e2540dafa28836951ea2d8c6b94032228525f4b400b",
+                  "document_id": "0001193125-14-383437",
+                  "filed_date": "2014-10-27",
+                  "form": "10-K",
+                  "period_end": "2013-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-14-383437"
+                  ],
+                  "unit": "USD",
+                  "value": "207000000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1800660379"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2014-09-27",
+          "period_start": "2013-09-29"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e9122fdd87d568f23e36d3083606f772b0d55d5ac6f2776239c562a46f0a57a3",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": "2014-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "53394000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "53394000000"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "207638e6a6db9a914c2b65ae359980dad7253ac92b599dc912f4fd3c57d1d0dd",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "290345000000"
+                },
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "3205c4e1b09cd133b0a0ceb979ca2aabee1ef955e28e3e1f9465c7e59bece10f",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "231839000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "INCONSISTENT_VINTAGE",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e9122fdd87d568f23e36d3083606f772b0d55d5ac6f2776239c562a46f0a57a3",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": "2014-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "53394000000"
+                },
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "207638e6a6db9a914c2b65ae359980dad7253ac92b599dc912f4fd3c57d1d0dd",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "290345000000"
+                },
+                {
+                  "accepted_at": "2015-10-28T20:31:09+00:00",
+                  "available_at": "2015-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "3205c4e1b09cd133b0a0ceb979ca2aabee1ef955e28e3e1f9465c7e59bece10f",
+                  "document_id": "0001193125-15-356351",
+                  "filed_date": "2015-10-28",
+                  "form": "10-K",
+                  "period_end": "2014-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001193125-15-356351"
+                  ],
+                  "unit": "USD",
+                  "value": "231839000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "INCONSISTENT_VINTAGE",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2015-09-26",
+          "period_start": "2014-09-28"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "4a937ef236414599833969c3acfaf8f3cc3c21af95a5da5fb61f445989362b4e",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": "2015-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "45687000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "45687000000"
+            },
+            {
+              "anchors": [
+                "0001628280-16-020309"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "1b0d42953e1e1f018eb756c4d37d5583d7d2713bf6f8b505d56c5094026470f0",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "321686000000"
+                },
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "207638e6a6db9a914c2b65ae359980dad7253ac92b599dc912f4fd3c57d1d0dd",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "290345000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1079439977"
+            },
+            {
+              "anchors": [
+                "0001628280-16-020309"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "4a937ef236414599833969c3acfaf8f3cc3c21af95a5da5fb61f445989362b4e",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": "2015-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "45687000000"
+                },
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "1b0d42953e1e1f018eb756c4d37d5583d7d2713bf6f8b505d56c5094026470f0",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "321686000000"
+                },
+                {
+                  "accepted_at": "2016-10-26T20:42:16+00:00",
+                  "available_at": "2016-10-27T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "207638e6a6db9a914c2b65ae359980dad7253ac92b599dc912f4fd3c57d1d0dd",
+                  "document_id": "0001628280-16-020309",
+                  "filed_date": "2016-10-26",
+                  "form": "10-K",
+                  "period_end": "2015-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0001628280-16-020309"
+                  ],
+                  "unit": "USD",
+                  "value": "290345000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1492963592"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2016-09-24",
+          "period_start": "2015-09-27"
+        },
+        {
+          "flags": [
+            "FIFTY_THREE_WEEK_YEAR",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "84ab35e2067481f4bd527759aac20ca2682386d195c86f82b3af66d4dfb61240",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": "2016-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "48351000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "48351000000"
+            },
+            {
+              "anchors": [
+                "0000320193-17-000070"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "14973e0a0cdbb4c1d3652a01fb80b12f905c71f329ad436ec5fe63c7ff553856",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "375319000000"
+                },
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "1b0d42953e1e1f018eb756c4d37d5583d7d2713bf6f8b505d56c5094026470f0",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "321686000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1667246943"
+            },
+            {
+              "anchors": [
+                "0000320193-17-000070"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "84ab35e2067481f4bd527759aac20ca2682386d195c86f82b3af66d4dfb61240",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": "2016-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "48351000000"
+                },
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "14973e0a0cdbb4c1d3652a01fb80b12f905c71f329ad436ec5fe63c7ff553856",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "375319000000"
+                },
+                {
+                  "accepted_at": "2017-11-03T12:01:37+00:00",
+                  "available_at": "2017-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "1b0d42953e1e1f018eb756c4d37d5583d7d2713bf6f8b505d56c5094026470f0",
+                  "document_id": "0000320193-17-000070",
+                  "filed_date": "2017-11-03",
+                  "form": "10-K",
+                  "period_end": "2016-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-17-000070"
+                  ],
+                  "unit": "USD",
+                  "value": "321686000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1387393204"
+            }
+          ],
+          "period_days": 371,
+          "period_end": "2017-09-30",
+          "period_start": "2016-09-25"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "822fe56962179cbeb1db0d57e0caf54a7df7272071cf8db53ef7641ed0448c37",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": "2017-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "59531000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "59531000000"
+            },
+            {
+              "anchors": [
+                "0000320193-18-000145"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e67c36c4c2242e9a1aef1100e6c879a7eb2b65f154ccb9a723c03228dd10e520",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "365725000000"
+                },
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "14973e0a0cdbb4c1d3652a01fb80b12f905c71f329ad436ec5fe63c7ff553856",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "375319000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "-0.0255622550"
+            },
+            {
+              "anchors": [
+                "0000320193-18-000145"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "822fe56962179cbeb1db0d57e0caf54a7df7272071cf8db53ef7641ed0448c37",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": "2017-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "59531000000"
+                },
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e67c36c4c2242e9a1aef1100e6c879a7eb2b65f154ccb9a723c03228dd10e520",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "365725000000"
+                },
+                {
+                  "accepted_at": "2018-11-05T13:01:40+00:00",
+                  "available_at": "2018-11-06T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "14973e0a0cdbb4c1d3652a01fb80b12f905c71f329ad436ec5fe63c7ff553856",
+                  "document_id": "0000320193-18-000145",
+                  "filed_date": "2018-11-05",
+                  "form": "10-K",
+                  "period_end": "2017-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-18-000145"
+                  ],
+                  "unit": "USD",
+                  "value": "375319000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1606679226"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2018-09-29",
+          "period_start": "2017-10-01"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "1a30cf4fcc812d8e23606e91b4eaf59b8b3cb41e1ce7ff97d604209a637f4bfc",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": "2018-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "55256000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "55256000000"
+            },
+            {
+              "anchors": [
+                "0000320193-19-000119"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0cecfdfa5804db80c40e8184ac2b7177298624227989b6187c4117ef9342a35d",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "338516000000"
+                },
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e67c36c4c2242e9a1aef1100e6c879a7eb2b65f154ccb9a723c03228dd10e520",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "365725000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "-0.0743974298"
+            },
+            {
+              "anchors": [
+                "0000320193-19-000119"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "1a30cf4fcc812d8e23606e91b4eaf59b8b3cb41e1ce7ff97d604209a637f4bfc",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": "2018-09-30",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "55256000000"
+                },
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0cecfdfa5804db80c40e8184ac2b7177298624227989b6187c4117ef9342a35d",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "338516000000"
+                },
+                {
+                  "accepted_at": "2019-10-30T22:12:36+00:00",
+                  "available_at": "2019-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "e67c36c4c2242e9a1aef1100e6c879a7eb2b65f154ccb9a723c03228dd10e520",
+                  "document_id": "0000320193-19-000119",
+                  "filed_date": "2019-10-31",
+                  "form": "10-K",
+                  "period_end": "2018-09-29",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-19-000119"
+                  ],
+                  "unit": "USD",
+                  "value": "365725000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1569235532"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2019-09-28",
+          "period_start": "2018-09-30"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "75fffb9e927a2bf570f5d5e5809267b606fbcbfb9c00533a3595a9a3e71fd252",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": "2019-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "57411000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "57411000000"
+            },
+            {
+              "anchors": [
+                "0000320193-20-000096"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "c9a081fa5c8dc86cab45eadbf184361b1b02aa435a64ae94851ed925ded4922b",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "323888000000"
+                },
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0cecfdfa5804db80c40e8184ac2b7177298624227989b6187c4117ef9342a35d",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "338516000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "-0.0432121377"
+            },
+            {
+              "anchors": [
+                "0000320193-20-000096"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "75fffb9e927a2bf570f5d5e5809267b606fbcbfb9c00533a3595a9a3e71fd252",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": "2019-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "57411000000"
+                },
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "c9a081fa5c8dc86cab45eadbf184361b1b02aa435a64ae94851ed925ded4922b",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "323888000000"
+                },
+                {
+                  "accepted_at": "2020-10-29T22:06:25+00:00",
+                  "available_at": "2020-10-31T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "0cecfdfa5804db80c40e8184ac2b7177298624227989b6187c4117ef9342a35d",
+                  "document_id": "0000320193-20-000096",
+                  "filed_date": "2020-10-30",
+                  "form": "10-K",
+                  "period_end": "2019-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-20-000096"
+                  ],
+                  "unit": "USD",
+                  "value": "338516000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1733413446"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2020-09-26",
+          "period_start": "2019-09-29"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e4910a159bd03eec414e08dd55c8baa9fafe01e6c1268257af270e502422cda9",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": "2020-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "94680000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "94680000000"
+            },
+            {
+              "anchors": [
+                "0000320193-21-000105"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ea63535ef080c08fcebd6c4859d8b79000f32e052652e335f1302e5c42a042f6",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "351002000000"
+                },
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "c9a081fa5c8dc86cab45eadbf184361b1b02aa435a64ae94851ed925ded4922b",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "323888000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.0837141234"
+            },
+            {
+              "anchors": [
+                "0000320193-21-000105"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e4910a159bd03eec414e08dd55c8baa9fafe01e6c1268257af270e502422cda9",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": "2020-09-27",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "94680000000"
+                },
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ea63535ef080c08fcebd6c4859d8b79000f32e052652e335f1302e5c42a042f6",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "351002000000"
+                },
+                {
+                  "accepted_at": "2021-10-28T22:04:28+00:00",
+                  "available_at": "2021-10-30T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "c9a081fa5c8dc86cab45eadbf184361b1b02aa435a64ae94851ed925ded4922b",
+                  "document_id": "0000320193-21-000105",
+                  "filed_date": "2021-10-29",
+                  "form": "10-K",
+                  "period_end": "2020-09-26",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-21-000105"
+                  ],
+                  "unit": "USD",
+                  "value": "323888000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2805790573"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2021-09-25",
+          "period_start": "2020-09-27"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "4d30552f909ddd862b6a34d763a587ffa6be53014c6713cdaf8e70ab507019d0",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": "2021-09-26",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "99803000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "99803000000"
+            },
+            {
+              "anchors": [
+                "0000320193-22-000108"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "487d16026f2aaa8fab354c8a6450ccb853fe88ca50df0ac7c069523c299580c0",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "352755000000"
+                },
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ea63535ef080c08fcebd6c4859d8b79000f32e052652e335f1302e5c42a042f6",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "351002000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.0049942735"
+            },
+            {
+              "anchors": [
+                "0000320193-22-000108"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "4d30552f909ddd862b6a34d763a587ffa6be53014c6713cdaf8e70ab507019d0",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": "2021-09-26",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "99803000000"
+                },
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "487d16026f2aaa8fab354c8a6450ccb853fe88ca50df0ac7c069523c299580c0",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "352755000000"
+                },
+                {
+                  "accepted_at": "2022-10-27T22:01:14+00:00",
+                  "available_at": "2022-10-29T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ea63535ef080c08fcebd6c4859d8b79000f32e052652e335f1302e5c42a042f6",
+                  "document_id": "0000320193-22-000108",
+                  "filed_date": "2022-10-28",
+                  "form": "10-K",
+                  "period_end": "2021-09-25",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-22-000108"
+                  ],
+                  "unit": "USD",
+                  "value": "351002000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2836291504"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2022-09-24",
+          "period_start": "2021-09-26"
+        },
+        {
+          "flags": [
+            "FIFTY_THREE_WEEK_YEAR",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "0f77a0697b6695ff296da848749318b761d5dd8e4ada38f0d3c683a0f8d65f8f",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": "2022-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "96995000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "96995000000"
+            },
+            {
+              "anchors": [
+                "0000320193-23-000106"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "113d5d1fdeed43ca4e4edb1a90daf553068027cd99d6c57c4622253f7b6cdd1a",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "352583000000"
+                },
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "487d16026f2aaa8fab354c8a6450ccb853fe88ca50df0ac7c069523c299580c0",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "352755000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "-0.0004875905"
+            },
+            {
+              "anchors": [
+                "0000320193-23-000106"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "0f77a0697b6695ff296da848749318b761d5dd8e4ada38f0d3c683a0f8d65f8f",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": "2022-09-25",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "96995000000"
+                },
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "113d5d1fdeed43ca4e4edb1a90daf553068027cd99d6c57c4622253f7b6cdd1a",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "352583000000"
+                },
+                {
+                  "accepted_at": "2023-11-02T22:08:27+00:00",
+                  "available_at": "2023-11-04T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "487d16026f2aaa8fab354c8a6450ccb853fe88ca50df0ac7c069523c299580c0",
+                  "document_id": "0000320193-23-000106",
+                  "filed_date": "2023-11-03",
+                  "form": "10-K",
+                  "period_end": "2022-09-24",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-23-000106"
+                  ],
+                  "unit": "USD",
+                  "value": "352755000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2750312616"
+            }
+          ],
+          "period_days": 371,
+          "period_end": "2023-09-30",
+          "period_start": "2022-09-25"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5fcd6fac4be4c66581bba44b20813e868b494f08a48540d29aa2e7a8ab0ae244",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": "2023-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "93736000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "93736000000"
+            },
+            {
+              "anchors": [
+                "0000320193-24-000123"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "53bae41fb6acc217b2313cfd93a89d8d5c99ad21b0a360746f1a925119bf97e9",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "364980000000"
+                },
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "113d5d1fdeed43ca4e4edb1a90daf553068027cd99d6c57c4622253f7b6cdd1a",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "352583000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.0351605154"
+            },
+            {
+              "anchors": [
+                "0000320193-24-000123"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5fcd6fac4be4c66581bba44b20813e868b494f08a48540d29aa2e7a8ab0ae244",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": "2023-10-01",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "93736000000"
+                },
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "53bae41fb6acc217b2313cfd93a89d8d5c99ad21b0a360746f1a925119bf97e9",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "364980000000"
+                },
+                {
+                  "accepted_at": "2024-11-01T10:01:36+00:00",
+                  "available_at": "2024-11-02T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "113d5d1fdeed43ca4e4edb1a90daf553068027cd99d6c57c4622253f7b6cdd1a",
+                  "document_id": "0000320193-24-000123",
+                  "filed_date": "2024-11-01",
+                  "form": "10-K",
+                  "period_end": "2023-09-30",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-24-000123"
+                  ],
+                  "unit": "USD",
+                  "value": "352583000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.2612620773"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2024-09-28",
+          "period_start": "2023-10-01"
+        },
+        {
+          "flags": [],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "8076481f065e3f97ba2940606887f0f41a21e20c54e527c12ac9d1bb74174ad9",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": "2024-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "112010000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "112010000000"
+            },
+            {
+              "anchors": [
+                "0000320193-25-000079"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "2faff9b074165263c899ac67ac84f700a4feb2e338e6082e018e4d6f220dff77",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "359241000000"
+                },
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "53bae41fb6acc217b2313cfd93a89d8d5c99ad21b0a360746f1a925119bf97e9",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "364980000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "-0.0157241493"
+            },
+            {
+              "anchors": [
+                "0000320193-25-000079"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "8076481f065e3f97ba2940606887f0f41a21e20c54e527c12ac9d1bb74174ad9",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": "2024-09-29",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "112010000000"
+                },
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "2faff9b074165263c899ac67ac84f700a4feb2e338e6082e018e4d6f220dff77",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "359241000000"
+                },
+                {
+                  "accepted_at": "2025-10-31T10:01:26+00:00",
+                  "available_at": "2025-11-01T04:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "53bae41fb6acc217b2313cfd93a89d8d5c99ad21b0a360746f1a925119bf97e9",
+                  "document_id": "0000320193-25-000079",
+                  "filed_date": "2025-10-31",
+                  "form": "10-K",
+                  "period_end": "2024-09-28",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-25-000079"
+                  ],
+                  "unit": "USD",
+                  "value": "364980000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.3093254683"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2025-09-27",
+          "period_start": "2024-09-29"
+        },
+        {
+          "flags": [],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "64a48c7c8dcae11f70ddbd4ff6df7bb770f99f94f4e4cd010129641c903d8d51",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2026-09-26",
+                  "period_start": "2025-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "132175000000"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "132175000000"
+            },
+            {
+              "anchors": [
+                "0000320193-26-000026"
+              ],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "36f013ea3bddc146ba41a66723401c62da5ec2ff00a0c2cf07bc19514c298bd5",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2026-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "404548000000"
+                },
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "2faff9b074165263c899ac67ac84f700a4feb2e338e6082e018e4d6f220dff77",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "359241000000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1261186780"
+            },
+            {
+              "anchors": [
+                "0000320193-26-000026"
+              ],
+              "flags": [],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "64a48c7c8dcae11f70ddbd4ff6df7bb770f99f94f4e4cd010129641c903d8d51",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2026-09-26",
+                  "period_start": "2025-09-28",
+                  "role": "net_income",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "132175000000"
+                },
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "36f013ea3bddc146ba41a66723401c62da5ec2ff00a0c2cf07bc19514c298bd5",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2026-09-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "404548000000"
+                },
+                {
+                  "accepted_at": "2026-11-03T13:05:15+00:00",
+                  "available_at": "2026-11-04T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "2faff9b074165263c899ac67ac84f700a4feb2e338e6082e018e4d6f220dff77",
+                  "document_id": "0000320193-26-000026",
+                  "filed_date": "2026-11-03",
+                  "form": "10-K",
+                  "period_end": "2025-09-27",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+                  "tied_documents": [
+                    "0000320193-26-000026"
+                  ],
+                  "unit": "USD",
+                  "value": "359241000000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.3461034396"
+            }
+          ],
+          "period_days": 364,
+          "period_end": "2026-09-26",
+          "period_start": "2025-09-28"
+        }
+      ],
+      "reasons": [],
+      "snapshot_hash": "e3046dd175f1851077c2f47cd7ed6b9d5ba890f8ebca057500c87e4496762cba",
+      "sources": [
+        {
+          "origin": "sec_live",
+          "retrieved_at": "2026-11-29T04:16:49.630521+00:00",
+          "role": "companyfacts",
+          "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+        },
+        {
+          "origin": "sec_live",
+          "retrieved_at": "2026-11-29T04:16:49.711682+00:00",
+          "role": "submissions",
+          "sha256": "11b7ed95c9b13eb0900649dc5ca9ff0a2736dd7bce7111761dcacae758ff45ad",
+          "url": "https://data.sec.gov/submissions/CIK0000320193.json"
+        }
+      ],
+      "ticker": "AAPL",
+      "warnings": [
+        "COVERAGE_INCOMPLETE_AFTER_RETRIEVAL"
+      ]
+    }
+  ],
+  "configuration": {
+    "annual_period_days": [
+      350,
+      380
+    ],
+    "eligible_forms": [
+      "10-K",
+      "10-K/A"
+    ],
+    "stale_after_months": 15
+  },
+  "notices": [
+    "Research data-quality baseline. Not investment advice; no recommendation, score or ranking.",
+    "Not evidence of investment performance, and not point-in-time data.",
+    "Company names, ticker and exchange are as reported at retrieval, not historical.",
+    "NetIncomeLoss is generally the amount attributable to the parent, while Assets is consolidated. With material noncontrolling interests, NetIncomeLoss / average Assets mixes the two."
+  ],
+  "provisional_reason": "Inputs and results have not been checked against the original filings.",
+  "report_status": "PROVISIONAL",
+  "spec_version": "atlas-screen-spec-0.2"
+}

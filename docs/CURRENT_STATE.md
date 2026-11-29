@@ -8,7 +8,9 @@ Demonstration: hypothetical $10,000 book, two invented instruments, fixed signal
 
 Provider/cache verification uses simulated callbacks, not real Claude/OpenAI output. Upstream calls are not yet routed through the cost ledger. Research API access and actual billing have not been exercised. Local approvals are operator records, not authenticated signatures.
 
-Verification: 109 tests pass on macOS 27.0 arm64 / Python 3.12.5 (2026-11-28): 28 control/integration, 63 snapshot, 18 on extracts of real responses (one is skipped where the full retained responses are absent). Setup and demo succeeded on the same machine. Windows is untested.
+Original screen verification: 162 tests passed on macOS 27.0 arm64 / Python 3.12.5 (2026-11-28): 28 control/integration, 63 snapshot, 18 on real-response extracts, 53 screen. Two compare against the full retained responses and are skipped where those are absent. Setup and demo succeeded on the same machine. Windows is untested.
+
+The combined suite also includes three PR-route tests: 165 tests total. At pinned commit `04908ee`, GitHub CI passed 163 and skipped two retained-response checks; the local owner report records all 165 passing with retained responses. The integration PR must pass fresh CI after merging current QA.
 
 Real-data check: Microsoft and Apple `Assets` and `NetIncomeLoss` snapshots (491 and 489 values) retained on 2026-11-29 UTC reconstruct from raw bytes; every value matches its raw row; as-of selection matches an independent calculation at every filing-date boundary. No parser mismatch found. Not compared with the filing documents. Details in `EVALUATION.md`.
 
@@ -26,6 +28,26 @@ Snapshot limitations:
 - Each snapshot is compared with its own raw bytes only; changes between retrievals are preserved but not reported.
 - Full responses and snapshots live only under ignored `runs/`; hashes do not prove origin and local files can be rewritten.
 
-Next task: write the deterministic financial-screen specification for owner review, before any code or results: universe, metrics and concepts, annual or trailing periods, fourth-quarter derivation, which filing forms may supply values, handling of unknown or reconstructed data, and the comparison baseline. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
+Financial screen (`screen.py`, `screen_report.py`; spec 0.2 in `docs/FINANCIAL_SCREEN_SPEC.md`): offline, deterministic, Apple and Microsoft only. Annual NetIncomeLoss, asset growth and NetIncomeLoss / average Assets from 10-K and 10-K/A rows, eligibility applied before revision choice; unavailable results carry reasons; ratios require one filing reporting all inputs. At cutoff 2026-11-29T04:30Z ratios exist for 17 of 20 Apple and 14 of 19 Microsoft years. Separate from previews, approvals and the cost ledger. Reports in `examples/screen/` are provisional.
+
+Commands:
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python screen_report.py --snapshot SNAPSHOT_HASH --as-of 2026-11-29T04:30:00+00:00 --format markdown
+```
+
+Screen gaps:
+- Human filing verification remains pending. The separate AI-assisted review checked selected filing figures and arithmetic but does not satisfy the human acceptance criterion.
+- A same-disk recovery backup passed local manifest, snapshot reload and report checks per the owner-side report. Owner confirmation of backup location and retention remains pending; see `docs/FINANCIAL_SCREEN_ACCEPTANCE.md` and `docs/BACKUP.md`.
+- NetIncomeLoss / average Assets mixes parent income with consolidated assets where noncontrolling interests are material; universe expansion is deferred.
+- No older consistent alternative for inconsistent inputs, and no acceptance-time tie-break (owner decisions).
+- Every historical period is flagged stale by the 15-month heuristic; use the company-level latest-period warning for freshness.
+
+Owner integration decision (2026-11-29): integrate the complete screen through PR #1 into QA after required checks, while preserving PROVISIONAL output and outstanding acceptance items. This is not authorization for Prod promotion, paid calls, or trading.
+
+Next task: complete the human E1–E8 filing review (spec section 10, item 2), record reviewer, date and findings in `EVALUATION.md`, and confirm backup retention. The metered provider gateway may be developed with simulated callbacks while those acceptance tasks are pending. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
 
 No live market feed, broker, scheduler, deployed service or investment-performance evidence exists in this release. Do not use the full upstream application as if Atlas's controls apply to it.
+
+Independent AI-assisted review (2026-11-28): see [FINANCIAL_SCREEN_REVIEW.md](FINANCIAL_SCREEN_REVIEW.md). Linux run discovered 162 tests: 160 passed and 2 skipped because full retained responses were absent. Selected worked-example figures were cross-checked against SEC filing documents and available ratios independently recalculated. This does not fulfill the specification's human acceptance check or confirm the owner's backup. Reports remain provisional. The backup restore example now refuses an existing destination before copying.
