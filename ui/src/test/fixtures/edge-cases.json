@@ -1,0 +1,1255 @@
+{
+  "as_of": "2027-01-01T00:00:00+00:00",
+  "companies": [
+    {
+      "cik": "9999999999",
+      "entity_name": "INVENTED CO",
+      "exchange": null,
+      "identity_observed_at": "2026-01-15T12:00:00+00:00",
+      "latest_annual_period_end": "2024-12-31",
+      "observed_by_as_of": true,
+      "periods": [
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2015-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "988e503dec4d77a0f188bc2cfc302e113d526121f9f3b6519694ca974dd5e3e6",
+                  "document_id": "9999999999-24-000001",
+                  "filed_date": "2015-02-15",
+                  "form": "10-K",
+                  "period_end": "2014-12-31",
+                  "period_start": "2014-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000001"
+                  ],
+                  "unit": "USD",
+                  "value": "-25"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "-25"
+            },
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2014-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2013-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "INELIGIBLE_SOURCES_ONLY",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "INELIGIBLE_SOURCES_ONLY",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2015-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "988e503dec4d77a0f188bc2cfc302e113d526121f9f3b6519694ca974dd5e3e6",
+                  "document_id": "9999999999-24-000001",
+                  "filed_date": "2015-02-15",
+                  "form": "10-K",
+                  "period_end": "2014-12-31",
+                  "period_start": "2014-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000001"
+                  ],
+                  "unit": "USD",
+                  "value": "-25"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2014-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2013-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "INELIGIBLE_SOURCES_ONLY",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "INELIGIBLE_SOURCES_ONLY",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 365,
+          "period_end": "2014-12-31",
+          "period_start": "2014-01-01"
+        },
+        {
+          "flags": [
+            "PERIOD_GAP",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2017-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "edf4ca04caa37af43bca7aaa04312538665f64997423b288874b093fa8ccdaea",
+                  "document_id": "9999999999-24-000003",
+                  "filed_date": "2017-02-15",
+                  "form": "10-K",
+                  "period_end": "2016-12-31",
+                  "period_start": "2016-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000003"
+                  ],
+                  "unit": "USD",
+                  "value": "50"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "50"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [
+                    "9999999999-24-000003",
+                    "9999999999-24-000004"
+                  ],
+                  "period_end": "2016-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2017-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ff7ef2b4e6eb375e3d29d98e7ee6aee32b7d62a7bbf9c20f482949383e651b98",
+                  "document_id": "9999999999-24-000003",
+                  "filed_date": "2017-02-15",
+                  "form": "10-K",
+                  "period_end": "2015-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000003"
+                  ],
+                  "unit": "USD",
+                  "value": "600"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "AMBIGUOUS_REVISION",
+                  "input": "ending_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2017-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "edf4ca04caa37af43bca7aaa04312538665f64997423b288874b093fa8ccdaea",
+                  "document_id": "9999999999-24-000003",
+                  "filed_date": "2017-02-15",
+                  "form": "10-K",
+                  "period_end": "2016-12-31",
+                  "period_start": "2016-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000003"
+                  ],
+                  "unit": "USD",
+                  "value": "50"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [
+                    "9999999999-24-000003",
+                    "9999999999-24-000004"
+                  ],
+                  "period_end": "2016-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2017-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "ff7ef2b4e6eb375e3d29d98e7ee6aee32b7d62a7bbf9c20f482949383e651b98",
+                  "document_id": "9999999999-24-000003",
+                  "filed_date": "2017-02-15",
+                  "form": "10-K",
+                  "period_end": "2015-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000003"
+                  ],
+                  "unit": "USD",
+                  "value": "600"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "AMBIGUOUS_REVISION",
+                  "input": "ending_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 366,
+          "period_end": "2016-12-31",
+          "period_start": "2016-01-01"
+        },
+        {
+          "flags": [
+            "NONSTANDARD_YEAR_LENGTH",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2018-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e5e9c13c6db6e62dda3ea614ecca4461cd0e76696519914b22a5f42173dee76a",
+                  "document_id": "9999999999-24-000005",
+                  "filed_date": "2018-02-15",
+                  "form": "10-K",
+                  "period_end": "2017-12-26",
+                  "period_start": "2017-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000005"
+                  ],
+                  "unit": "USD",
+                  "value": "10"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "10"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2018-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "874866fb1fc7df9f04ecf09500ec5fa8c6f7f2aaf6e4ccf7da7b67093862278b",
+                  "document_id": "9999999999-24-000005",
+                  "filed_date": "2018-02-15",
+                  "form": "10-K",
+                  "period_end": "2017-12-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000005"
+                  ],
+                  "unit": "USD",
+                  "value": "0"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [
+                    "9999999999-24-000003",
+                    "9999999999-24-000004"
+                  ],
+                  "period_end": "2016-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "NON_POSITIVE_ASSETS",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "AMBIGUOUS_REVISION",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2018-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "e5e9c13c6db6e62dda3ea614ecca4461cd0e76696519914b22a5f42173dee76a",
+                  "document_id": "9999999999-24-000005",
+                  "filed_date": "2018-02-15",
+                  "form": "10-K",
+                  "period_end": "2017-12-26",
+                  "period_start": "2017-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000005"
+                  ],
+                  "unit": "USD",
+                  "value": "10"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2018-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "874866fb1fc7df9f04ecf09500ec5fa8c6f7f2aaf6e4ccf7da7b67093862278b",
+                  "document_id": "9999999999-24-000005",
+                  "filed_date": "2018-02-15",
+                  "form": "10-K",
+                  "period_end": "2017-12-26",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000005"
+                  ],
+                  "unit": "USD",
+                  "value": "0"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [
+                    "9999999999-24-000003",
+                    "9999999999-24-000004"
+                  ],
+                  "period_end": "2016-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "NON_POSITIVE_ASSETS",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "AMBIGUOUS_REVISION",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 360,
+          "period_end": "2017-12-26",
+          "period_start": "2017-01-01"
+        },
+        {
+          "flags": [
+            "PERIOD_GAP",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2019-03-16T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "8dbb32698fc0d972f5f4bed0b353c9f567ff68a5273efa59450fd5a9d8d9b1f5",
+                  "document_id": "9999999999-24-000006",
+                  "filed_date": "2019-03-15",
+                  "form": "10-K",
+                  "period_end": "2018-12-31",
+                  "period_start": "2018-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000006"
+                  ],
+                  "unit": "USD",
+                  "value": "11"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "USD"
+            },
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2018-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2017-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2019-03-16T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "8dbb32698fc0d972f5f4bed0b353c9f567ff68a5273efa59450fd5a9d8d9b1f5",
+                  "document_id": "9999999999-24-000006",
+                  "filed_date": "2019-03-15",
+                  "form": "10-K",
+                  "period_end": "2018-12-31",
+                  "period_start": "2018-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000006"
+                  ],
+                  "unit": "USD",
+                  "value": "11"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2018-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2017-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 365,
+          "period_end": "2018-12-31",
+          "period_start": "2018-01-01"
+        },
+        {
+          "flags": [
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2019-03-16T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "be222ae3421ad1115ba5ae66d36556f9d0eb467e9d75ad6376e198c51200c794",
+                  "document_id": "9999999999-24-000006",
+                  "filed_date": "2019-03-15",
+                  "form": "10-K",
+                  "period_end": "2019-01-31",
+                  "period_start": "2018-02-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000006"
+                  ],
+                  "unit": "USD",
+                  "value": "12"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "USD"
+            },
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2019-01-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2018-01-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2019-03-16T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "be222ae3421ad1115ba5ae66d36556f9d0eb467e9d75ad6376e198c51200c794",
+                  "document_id": "9999999999-24-000006",
+                  "filed_date": "2019-03-15",
+                  "form": "10-K",
+                  "period_end": "2019-01-31",
+                  "period_start": "2018-02-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000006"
+                  ],
+                  "unit": "USD",
+                  "value": "12"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2019-01-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2018-01-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "OVERLAPPING_PERIODS",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 365,
+          "period_end": "2019-01-31",
+          "period_start": "2018-02-01"
+        },
+        {
+          "flags": [
+            "PERIOD_GAP",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "AMENDMENT_SOURCE",
+                "REVISED"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": "2021-06-01T10:00:00+00:00",
+                  "available_at": "2021-06-02T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9c220c4903417342874c8b034f5d15ad81c3f5d1f68a52043a81e9f044fed5b6",
+                  "document_id": "9999999999-24-000008",
+                  "filed_date": "2021-06-01",
+                  "form": "10-K/A",
+                  "period_end": "2020-12-31",
+                  "period_start": "2020-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000008"
+                  ],
+                  "unit": "USD",
+                  "value": "90"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "90"
+            },
+            {
+              "anchors": [
+                "9999999999-24-000007"
+              ],
+              "flags": [
+                "MIXED_SOURCE_FILINGS",
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "b1392c514dfb7dae01025501bf88dfa74b098335d083b46aee6db55ae656cb2f",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2020-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "1000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2021-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "01f2e314610ac8e2467a14c2082d302f752743e09146e9dc7e471e95b086f3fa",
+                  "document_id": "9999999999-24-000007",
+                  "filed_date": "2021-02-15",
+                  "form": "10-K",
+                  "period_end": "2019-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000007"
+                  ],
+                  "unit": "USD",
+                  "value": "900"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [],
+              "status": "available",
+              "unit": "fraction",
+              "value": "0.1111111111"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "AMENDMENT_SOURCE",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": "2021-06-01T10:00:00+00:00",
+                  "available_at": "2021-06-02T04:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "9c220c4903417342874c8b034f5d15ad81c3f5d1f68a52043a81e9f044fed5b6",
+                  "document_id": "9999999999-24-000008",
+                  "filed_date": "2021-06-01",
+                  "form": "10-K/A",
+                  "period_end": "2020-12-31",
+                  "period_start": "2020-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000008"
+                  ],
+                  "unit": "USD",
+                  "value": "90"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "b1392c514dfb7dae01025501bf88dfa74b098335d083b46aee6db55ae656cb2f",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2020-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "1000"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2021-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "01f2e314610ac8e2467a14c2082d302f752743e09146e9dc7e471e95b086f3fa",
+                  "document_id": "9999999999-24-000007",
+                  "filed_date": "2021-02-15",
+                  "form": "10-K",
+                  "period_end": "2019-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000007"
+                  ],
+                  "unit": "USD",
+                  "value": "900"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "INCONSISTENT_VINTAGE",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 366,
+          "period_end": "2020-12-31",
+          "period_start": "2020-01-01"
+        },
+        {
+          "flags": [
+            "FIFTY_THREE_WEEK_YEAR",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "1d8fa9ff03b5e8623628762b02502debd7e1659f86f8a90cb732e41d46c4da67",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2022-01-06",
+                  "period_start": "2021-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "100"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "100"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "INELIGIBLE_VALUE_DIFFERS",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2023-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "01446991d0a33771cf1e3f7da665743fc626af61d8ea6a2f37941e2120691f5e",
+                  "document_id": "9999999999-24-000010",
+                  "filed_date": "2023-02-15",
+                  "form": "10-K",
+                  "period_end": "2022-01-06",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000010"
+                  ],
+                  "unit": "USD",
+                  "value": "1150"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "b1392c514dfb7dae01025501bf88dfa74b098335d083b46aee6db55ae656cb2f",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2020-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "1000"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "INCONSISTENT_VINTAGE",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "INELIGIBLE_VALUE_DIFFERS",
+                "NO_ACCEPTANCE_TIME",
+                "REVISED"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "1d8fa9ff03b5e8623628762b02502debd7e1659f86f8a90cb732e41d46c4da67",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2022-01-06",
+                  "period_start": "2021-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "100"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2023-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "01446991d0a33771cf1e3f7da665743fc626af61d8ea6a2f37941e2120691f5e",
+                  "document_id": "9999999999-24-000010",
+                  "filed_date": "2023-02-15",
+                  "form": "10-K",
+                  "period_end": "2022-01-06",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000010"
+                  ],
+                  "unit": "USD",
+                  "value": "1150"
+                },
+                {
+                  "accepted_at": null,
+                  "available_at": "2022-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:Assets",
+                  "content_hash": "b1392c514dfb7dae01025501bf88dfa74b098335d083b46aee6db55ae656cb2f",
+                  "document_id": "9999999999-24-000009",
+                  "filed_date": "2022-02-15",
+                  "form": "10-K",
+                  "period_end": "2020-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000009"
+                  ],
+                  "unit": "USD",
+                  "value": "1000"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "INCONSISTENT_VINTAGE",
+                  "input": null
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 371,
+          "period_end": "2022-01-06",
+          "period_start": "2021-01-01"
+        },
+        {
+          "flags": [
+            "PERIOD_GAP",
+            "STALE_PERIOD"
+          ],
+          "metrics": [
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "annual_net_income_loss",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2025-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5ca592f8787621e4efd66a600185db8a2c6cfb84041b2f7eb6bec1596cc40c36",
+                  "document_id": "9999999999-24-000012",
+                  "filed_date": "2025-02-15",
+                  "form": "10-K",
+                  "period_end": "2024-12-31",
+                  "period_start": "2024-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000012"
+                  ],
+                  "unit": "USD",
+                  "value": "5"
+                }
+              ],
+              "label": "NetIncomeLoss for the annual period",
+              "reasons": [],
+              "status": "available",
+              "unit": "USD",
+              "value": "5"
+            },
+            {
+              "anchors": [],
+              "flags": [],
+              "id": "asset_growth",
+              "inputs": [
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2024-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2023-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "(ending Assets - beginning Assets) / beginning Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            },
+            {
+              "anchors": [],
+              "flags": [
+                "NO_ACCEPTANCE_TIME"
+              ],
+              "id": "net_income_loss_to_average_assets",
+              "inputs": [
+                {
+                  "accepted_at": null,
+                  "available_at": "2025-02-16T05:00:00+00:00",
+                  "concept": "us-gaap:NetIncomeLoss",
+                  "content_hash": "5ca592f8787621e4efd66a600185db8a2c6cfb84041b2f7eb6bec1596cc40c36",
+                  "document_id": "9999999999-24-000012",
+                  "filed_date": "2025-02-15",
+                  "form": "10-K",
+                  "period_end": "2024-12-31",
+                  "period_start": "2024-01-01",
+                  "role": "net_income",
+                  "source_url": "fixture://companyfacts",
+                  "tied_documents": [
+                    "9999999999-24-000012"
+                  ],
+                  "unit": "USD",
+                  "value": "5"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2024-12-31",
+                  "period_start": null,
+                  "role": "ending_assets",
+                  "unit": "USD"
+                },
+                {
+                  "concept": "us-gaap:Assets",
+                  "conflicting_documents": [],
+                  "period_end": "2023-12-31",
+                  "period_start": null,
+                  "role": "beginning_assets",
+                  "unit": "USD"
+                }
+              ],
+              "label": "NetIncomeLoss / average Assets",
+              "reasons": [
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "ending_assets"
+                },
+                {
+                  "code": "NO_VISIBLE_VALUE",
+                  "input": "beginning_assets"
+                }
+              ],
+              "status": "unavailable",
+              "unit": "fraction"
+            }
+          ],
+          "period_days": 366,
+          "period_end": "2024-12-31",
+          "period_start": "2024-01-01"
+        }
+      ],
+      "reasons": [],
+      "snapshot_hash": "5faa728ae335cb4a108ed91ea6a128f6e6070b5fb6dda701391e3d29a7e7a91b",
+      "sources": [
+        {
+          "origin": "fixture",
+          "retrieved_at": "2026-01-15T12:00:00+00:00",
+          "role": "companyfacts",
+          "sha256": "59d47996d1d19b08c366ea292f2ad1ffa64ea2f5ea519d2ed27b26604d0250bf",
+          "url": "fixture://companyfacts"
+        },
+        {
+          "origin": "fixture",
+          "retrieved_at": "2026-01-15T12:00:00+00:00",
+          "role": "submissions",
+          "sha256": "fef653b73417f5b9451a63daf63d1e879dd14bfe46b8e10d218d0141db1963b2",
+          "url": "fixture://submissions"
+        }
+      ],
+      "ticker": "INVT",
+      "warnings": [
+        "COVERAGE_INCOMPLETE_AFTER_RETRIEVAL",
+        "NOT_LIVE_SOURCE",
+        "LATEST_ANNUAL_PERIOD_STALE"
+      ]
+    }
+  ],
+  "configuration": {
+    "annual_period_days": [
+      350,
+      380
+    ],
+    "eligible_forms": [
+      "10-K",
+      "10-K/A"
+    ],
+    "stale_after_months": 15
+  },
+  "notices": [
+    "Research data-quality baseline. Not investment advice; no recommendation, score or ranking.",
+    "Not evidence of investment performance, and not point-in-time data.",
+    "Company names, ticker and exchange are as reported at retrieval, not historical.",
+    "NetIncomeLoss is generally the amount attributable to the parent, while Assets is consolidated. With material noncontrolling interests, NetIncomeLoss / average Assets mixes the two."
+  ],
+  "provisional_reason": "Inputs and results have not been checked against the original filings.",
+  "report_status": "PROVISIONAL",
+  "spec_version": "atlas-screen-spec-0.2"
+}

@@ -10,6 +10,7 @@ Read `docs/CURRENT_STATE.md` first. Read targeted source and relevant document s
 - Tests: `.venv/bin/python -m unittest discover -s tests -v`.
 - Demo: `.venv/bin/python atlas_control.py demo`.
 - Offline financial screen: `screen_report.py`; rules in `docs/FINANCIAL_SCREEN_SPEC.md`. Reports stay provisional.
+- UI: React + TypeScript + Vite in `ui/` (owner requirement), read-only; checks are `npm run check` there with Node 24. Details in `ui/README.md`.
 - Windows uses `.venv\Scripts\python.exe`.
 - Scope: fictional prices/signals, manual local approvals, SQLite records, reusable cache/cost reservations, financial-source snapshots.
 - SEC retrieval (`sec_snapshot.py fetch`) stays off by default; never invent or fill in the user-agent contact.

@@ -24,3 +24,19 @@ jobs:
         run: python scripts/check_pr_route.py
       - name: Install pinned integration and run offline tests
         run: python setup_atlas.py
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: ui/.nvmrc
+          package-manager-cache: false
+      - name: Install locked UI dependencies
+        working-directory: ui
+        run: npm ci --ignore-scripts
+      - name: Type-check the UI
+        working-directory: ui
+        run: npm run typecheck
+      - name: Test the UI
+        working-directory: ui
+        run: npm test
+      - name: Build the UI
+        working-directory: ui
+        run: npm run build
