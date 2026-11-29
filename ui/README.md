@@ -10,12 +10,19 @@ A local, read-only React + TypeScript app for reading `screen_report.py` output.
 - npm, which ships with Node.
 - Verified on macOS (Apple silicon) with Node 24.22.3 and in Chrome. CI runs the checks on Linux. Windows, Safari and Firefox are untested.
 
-Check with `node --version`. If it is older, use the [Node.js installer](https://nodejs.org/en/download), `nvm install` from this folder, or Homebrew. This Homebrew form changes only the current terminal:
+Check with `node --version`. If it is older, use the [Node.js installer](https://nodejs.org/en/download), which replaces your installed Node, or `nvm install` from this folder. On an Apple silicon Mac you can instead unpack the pinned version beside your current one. This changes `PATH` for the current terminal only:
 
 ```bash
-brew install node@24
-export PATH="$(brew --prefix node@24)/bin:$PATH"
+NODE=node-v24.22.3-darwin-arm64
+mkdir -p "$HOME/.local/atlas-node" && cd "$HOME/.local/atlas-node" &&
+curl -fsSLO "https://nodejs.org/dist/v24.22.3/$NODE.tar.gz" &&
+curl -fsSL https://nodejs.org/dist/v24.22.3/SHASUMS256.txt | grep " $NODE.tar.gz$" | shasum -a 256 -c - &&
+tar -xzf "$NODE.tar.gz" &&
+export PATH="$PWD/$NODE/bin:$PATH" &&
+cd - >/dev/null
 ```
+
+In a later terminal, only the `PATH` line is needed: `export PATH="$HOME/.local/atlas-node/node-v24.22.3-darwin-arm64/bin:$PATH"`.
 
 ## Install and start
 
