@@ -20,3 +20,5 @@ Read `docs/CURRENT_STATE.md` first. Read targeted source and relevant document s
 - Keep changes focused; run meaningful checks; update `docs/CURRENT_STATE.md` when capabilities change.
 
 Details: `docs/EVALUATION.md`, `README.md`, `docs/NEXT_STEPS.md`.
+
+Git workflow: read `docs/GIT_WORKFLOW.md`. Branch from QA, push feature branches, open PRs into QA, and promote QA to Prod through a separate PR. Never push directly to QA, Prod or legacy master. Server protection is active, Prod is the default, and master is read-only. Respect the required PR checks and admin enforcement; never disable or bypass protection to merge.

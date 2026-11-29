@@ -1,0 +1,26 @@
+name: Atlas PR checks
+on:
+  pull_request:
+    branches: [QA, Prod, master]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: atlas-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    name: Atlas PR checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Validate PR route
+        run: python scripts/check_pr_route.py
+      - name: Install pinned integration and run offline tests
+        run: python setup_atlas.py
