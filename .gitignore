@@ -5,6 +5,10 @@ vendor/
 # Local run output, including snapshot stores
 runs/
 
+# UI dependencies and build output
+node_modules/
+ui/dist/
+
 # Python caches
 __pycache__/
 *.py[cod]

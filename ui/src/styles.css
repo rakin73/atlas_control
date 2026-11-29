@@ -1,0 +1,608 @@
+:root {
+  color-scheme: light dark;
+  --page: #f5f6f4;
+  --card: #ffffff;
+  --ink: #18201d;
+  --muted: #55605b;
+  --line: #d5dad6;
+  --accent: #14614a;
+  --accent-ink: #ffffff;
+  --warn-bg: #fff5d6;
+  --warn-line: #a8770a;
+  --bad-bg: #fdeceb;
+  --bad-line: #b3261e;
+  --chip: #e9ecea;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111513;
+    --card: #1a201d;
+    --ink: #e8ede9;
+    --muted: #a7b3ad;
+    --line: #333c37;
+    --accent: #6fcfaa;
+    --accent-ink: #0c1712;
+    --warn-bg: #352b0e;
+    --warn-line: #d9a520;
+    --bad-bg: #3a1c1a;
+    --bad-line: #f08a82;
+    --chip: #2a322e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+}
+
+.masthead,
+.toolbar,
+main {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: 1.4rem;
+}
+h2 {
+  font-size: 1.3rem;
+}
+h3 {
+  font-size: 1.1rem;
+}
+h4 {
+  font-size: 1rem;
+  margin-top: 16px;
+}
+p {
+  margin: 0 0 12px;
+}
+a {
+  color: var(--accent);
+}
+code,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+}
+code,
+a {
+  overflow-wrap: anywhere;
+}
+small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.muted {
+  color: var(--muted);
+}
+.number {
+  font-variant-numeric: tabular-nums;
+}
+.nowrap {
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.cell {
+  position: relative;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+}
+.skip:focus {
+  left: 8px;
+  top: 8px;
+  padding: 8px 12px;
+  background: var(--card);
+  z-index: 1;
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 16px;
+}
+.masthead p {
+  margin: 0;
+}
+.masthead div p {
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.badge.provisional {
+  background: var(--warn-bg);
+  border-color: var(--warn-line);
+  letter-spacing: 0.04em;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+.companies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+button,
+select,
+input::file-selector-button {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+button:hover,
+select:hover,
+input::file-selector-button:hover {
+  border-color: var(--accent);
+}
+.companies button {
+  text-align: left;
+  font-weight: 600;
+}
+.companies button span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.companies button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.companies button[aria-pressed="true"] small {
+  color: inherit;
+}
+.open {
+  max-width: 100%;
+}
+.open label {
+  display: block;
+  font-weight: 600;
+}
+.open input {
+  max-width: 100%;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  min-width: 0;
+}
+.empty {
+  border-style: dashed;
+}
+
+.error {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--bad-bg);
+  border: 2px solid var(--bad-line);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+.error p {
+  margin: 4px 0 0;
+}
+.status:empty {
+  margin: 0;
+}
+
+.company-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.company-title h2 {
+  margin: 0;
+}
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 0 0 12px;
+}
+.facts dt,
+.field dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.facts dd span {
+  display: block;
+}
+.warnings {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+.warnings li {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.tabs button {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-weight: 600;
+  color: var(--muted);
+}
+.tabs button[aria-selected="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+.knowledge {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  column-gap: 16px;
+}
+.knowledge ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.knowledge {
+  align-items: start;
+}
+.limits {
+  border-left: 4px solid var(--warn-line);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 12px;
+}
+.tile-name {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.tile .number {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.tile .unavailable {
+  font-size: 1.1rem;
+}
+.raw {
+  color: var(--muted);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+.tile-link {
+  margin-top: auto;
+  padding-top: 8px;
+  color: var(--accent);
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.periods {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.periods th,
+.periods td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.periods thead th {
+  font-size: 0.8rem;
+  color: var(--muted);
+  vertical-align: bottom;
+}
+.periods .figure {
+  text-align: right;
+}
+.cell {
+  width: 100%;
+  text-align: right;
+  border-color: transparent;
+  background: transparent;
+  padding: 4px 6px;
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+}
+.unavailable strong,
+strong.unavailable {
+  display: block;
+  color: var(--muted);
+  font-style: italic;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 280px;
+}
+.chips li {
+  background: var(--chip);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 0.75rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 28px;
+}
+.meanings {
+  margin: 8px 0 0;
+}
+.meanings div {
+  margin-bottom: 8px;
+}
+.meanings dt {
+  font-weight: 600;
+}
+.meanings dd {
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.controls label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8rem;
+  color: var(--muted);
+  max-width: 100%;
+}
+.controls select {
+  font-size: 1rem;
+  color: var(--ink);
+  max-width: 100%;
+}
+.headline {
+  font-size: 1.8rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.headline small {
+  font-size: 0.95rem;
+}
+.reasons {
+  padding-left: 20px;
+}
+.plain {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  column-gap: 16px;
+}
+.input-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.card dl {
+  margin: 0;
+}
+.field {
+  margin-bottom: 8px;
+}
+.field dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+pre {
+  max-height: 420px;
+  overflow: auto;
+}
+
+.history {
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  padding: 16px 0 32px;
+}
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+.history li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+/* Phones and narrow windows: each period becomes a labelled card. */
+@media (max-width: 760px) {
+  /* Keep the report's identity and limits on the first screen. */
+  .masthead {
+    padding-top: 12px;
+  }
+  .masthead div p {
+    display: none;
+  }
+  .toolbar {
+    gap: 8px;
+    margin: 8px auto 12px;
+  }
+  .toolbar nav,
+  .open {
+    width: 100%;
+  }
+  .companies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+  .companies button {
+    width: 100%;
+    height: 100%;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .controls select {
+    width: 100%;
+  }
+  .periods,
+  .periods tbody,
+  .periods tr,
+  .periods tbody th,
+  .periods td {
+    display: block;
+  }
+  .periods {
+    border: 0;
+    background: none;
+  }
+  .periods thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .periods tr {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 4px 0;
+  }
+  .periods tbody th {
+    font-size: 1.05rem;
+  }
+  .periods td {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 8px;
+    align-items: center;
+    border: 0;
+    padding: 2px 10px;
+  }
+  .periods td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-align: left;
+  }
+  .cell {
+    min-height: 44px;
+  }
+}
