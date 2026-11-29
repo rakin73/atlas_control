@@ -4,6 +4,8 @@ An approval-controlled, synthetic paper demonstration integrated with a fixed ve
 
 **This release has no live market feed, real AI inference, brokerage connection, or performance claim.** Optional SEC filing retrieval is described below and is off by default. Its two invented instruments and prices make failures reproducible. The simulated operator used by the one-command demonstration is visibly labeled. Manual commands require a separate approval.
 
+**Working on this repository?** Start with the [VS Code and GitHub workflow guide](docs/REPOSITORY_GUIDE.md).
+
 ## What's new
 
 - Reuses actual upstream assessment, portfolio construction, order sizing, risk limits, spread/commission modeling, and the in-memory simulated broker.
