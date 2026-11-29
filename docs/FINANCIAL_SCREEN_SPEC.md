@@ -1,6 +1,8 @@
 # Financial-quality screen: baseline specification
 
-Spec version `atlas-screen-spec-0.2`. Written 2026-11-28; owner decisions applied the same day. **Status: implemented in `screen.py` and `screen_report.py`. All reports are provisional: no result has been checked against the original filings.**
+Spec version `atlas-screen-spec-0.2`. Written 2026-11-28; owner decisions applied the same day. **Status: implemented in `screen.py` and `screen_report.py`. All reports are provisional: human filing verification is pending. An AI-assisted filing cross-check is documented separately.**
+
+Owner integration decision (2026-11-29): the owner authorized merging the implementation into QA after current checks. This permits development integration with provisional reports; it does not mark acceptance item 2 complete or authorize promotion to Prod, paid research or trading.
 
 ## 1. Purpose and boundaries
 
