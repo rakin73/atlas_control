@@ -113,6 +113,19 @@ python sec_snapshot.py check --cik CIK --ticker TICKER --concept us-gaap:Assets:
 
 `check` is offline and reads the most recently retrieved live response of each kind for that CIK. For each concept it reports the units found, rows accepted, grouped rejection reasons with the first affected row, fields the parser does not recognize, and how many accepted rows appear in the recent-filings list. It creates no snapshot and relaxes no rule. It exits 0 when the parser accepts the input and 3 when it does not. Later checks are skipped when one they depend on fails, so fixing one problem can reveal another.
 
+## Financial screen
+
+An offline research baseline over stored snapshots for Apple and Microsoft: annual `NetIncomeLoss`, asset growth, and `NetIncomeLoss` / average `Assets`. It is not investment advice and not a shareholder-return measure. **Reports are provisional until checked against the original filings.** Rules: [specification](docs/FINANCIAL_SCREEN_SPEC.md). Examples: [Apple](examples/screen/aapl.md), [Microsoft](examples/screen/msft.md).
+
+```bash
+python screen_report.py \
+  --snapshot e3046dd175f1851077c2f47cd7ed6b9d5ba890f8ebca057500c87e4496762cba \
+  --snapshot d8672f42114703fef5ca444c027c95fa6506ee568f5a893fc822909ebbe81465 \
+  --as-of 2026-11-29T04:30:00+00:00 --format markdown
+```
+
+Use `--format json` (default) for the full record, `--stale-months` to change the 15-month staleness heuristic, and `--store` for another snapshot folder. The pinned snapshots are not in Git; without them, tests use compact extracts and the committed example reports. See [backup and restore](docs/BACKUP.md).
+
 ## Verification
 
 ```bash

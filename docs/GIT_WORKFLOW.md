@@ -95,7 +95,7 @@ References:
 
 ## Secret scanning administration
 
-At the last owner-admin read-back on 2026-11-29, GitHub secret scanning and secret-scanning push protection were disabled. Branch protection does not replace either feature. The current connector cannot change repository security settings.
+On 2026-11-29, the authenticated owner CLI enabled GitHub secret scanning and secret-scanning push protection. A separate owner-admin read confirmed both settings. Branch protection does not replace either feature. The current connector cannot change repository security settings.
 
 The owner can enable the two features with the GitHub CLI, then read back the state:
 
