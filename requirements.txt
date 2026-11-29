@@ -1,0 +1,8 @@
+# Minimal dependencies for Atlas's offline integration, not the full upstream app.
+pydantic==2.13.4
+numpy==2.3.5
+pandas==2.2.3
+requests==2.34.2
+python-dotenv==1.2.2
+PyYAML==6.0.3
+tzdata>=2025.2

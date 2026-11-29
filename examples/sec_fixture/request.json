@@ -1,0 +1,10 @@
+{
+  "notice": "Invented company and figures, shaped like SEC responses. Not SEC data.",
+  "cik": "9999999999",
+  "ticker": "DEMOF",
+  "retrieved_at": "2025-03-01T12:00:00+00:00",
+  "concepts": [
+    {"taxonomy": "us-gaap", "concept": "Assets", "unit": "USD", "period_type": "instant"},
+    {"taxonomy": "us-gaap", "concept": "Revenues", "unit": "USD", "period_type": "duration"}
+  ]
+}

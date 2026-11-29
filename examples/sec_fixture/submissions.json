@@ -1,0 +1,15 @@
+{
+  "cik": "9999999999",
+  "name": "Atlas Fixture Corp (Fictional)",
+  "tickers": ["DEMOF"],
+  "exchanges": ["FIXTURE"],
+  "filings": {
+    "recent": {
+      "accessionNumber": ["9999999999-25-000001", "9999999999-24-000002", "9999999999-24-000001"],
+      "filingDate": ["2025-02-14", "2024-05-10", "2024-02-15"],
+      "acceptanceDateTime": ["2025-02-14T21:05:00.000Z", "2024-05-10T20:30:00.000Z", "2024-02-15T21:10:00.000Z"],
+      "form": ["10-K", "10-K/A", "10-K"]
+    },
+    "files": []
+  }
+}

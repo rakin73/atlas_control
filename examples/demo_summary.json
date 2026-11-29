@@ -1,0 +1,22 @@
+{
+  "mode": "SYNTHETIC_OFFLINE_DEMO",
+  "upstream_commit": "5c553b5222044f6a5527bd377b4104c50ee0ad28",
+  "unapproved_commit_blocked": true,
+  "demo_operator": "SIMULATED_DEMO_OPERATOR",
+  "book": {
+    "revision": 1,
+    "state": {
+      "cash": 5997.849999999999,
+      "positions": {
+        "DEMO_A": 20,
+        "DEMO_B": 10
+      }
+    }
+  },
+  "events_verified": 4,
+  "fixture_worker_calls": 1,
+  "second_request_cached": true,
+  "research_cost_actual_cents": 0,
+  "real_model_calls": 0,
+  "notice": "Fictional instruments, fixed signals and invented prices. This is not a return test or live paper trading."
+}

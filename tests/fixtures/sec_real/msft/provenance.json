@@ -1,0 +1,111 @@
+{
+  "notice": "Compact extract of retained SEC responses. Rows are copied unchanged; unselected content is omitted. This is not a complete response and is loaded as a fixture, never as sec_live.",
+  "cik": "0000789019",
+  "ticker": "MSFT",
+  "full_snapshot_hash": "d8672f42114703fef5ca444c027c95fa6506ee568f5a893fc822909ebbe81465",
+  "full_sources": [
+    {
+      "bytes": 4938072,
+      "origin": "sec_live",
+      "retrieved_at": "2026-11-29T04:16:10.462588+00:00",
+      "role": "companyfacts",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json"
+    },
+    {
+      "bytes": 185316,
+      "origin": "sec_live",
+      "retrieved_at": "2026-11-29T04:16:10.541100+00:00",
+      "role": "submissions",
+      "sha256": "562abb0a5e834bd4c5510e4cc2e130c5d9cf8b1c076328804f7588c6a03f2963",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json"
+    }
+  ],
+  "selected_periods": [
+    [
+      "Assets",
+      null,
+      "2014-06-30"
+    ],
+    [
+      "Assets",
+      null,
+      "2015-06-30"
+    ],
+    [
+      "Assets",
+      null,
+      "2017-06-30"
+    ],
+    [
+      "Assets",
+      null,
+      "2025-06-30"
+    ],
+    [
+      "Assets",
+      null,
+      "2026-06-30"
+    ],
+    [
+      "Assets",
+      null,
+      "2026-09-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2015-07-01",
+      "2016-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2016-07-01",
+      "2016-09-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2016-07-01",
+      "2016-12-31"
+    ],
+    [
+      "NetIncomeLoss",
+      "2016-10-01",
+      "2016-12-31"
+    ],
+    [
+      "NetIncomeLoss",
+      "2016-07-01",
+      "2017-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2017-04-01",
+      "2017-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2021-07-01",
+      "2022-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-07-01",
+      "2025-09-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-07-01",
+      "2026-06-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2026-07-01",
+      "2026-09-30"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+# Environments and fetched upstream source
+.venv/
+vendor/
+
+# Local run output, including snapshot stores
+runs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment files and credentials
+.env
+.env.*
+*.env
+credentials*
+*credentials*.json
+secrets*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*

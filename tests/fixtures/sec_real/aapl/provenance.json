@@ -1,0 +1,131 @@
+{
+  "notice": "Compact extract of retained SEC responses. Rows are copied unchanged; unselected content is omitted. This is not a complete response and is loaded as a fixture, never as sec_live.",
+  "cik": "0000320193",
+  "ticker": "AAPL",
+  "full_snapshot_hash": "e3046dd175f1851077c2f47cd7ed6b9d5ba890f8ebca057500c87e4496762cba",
+  "full_sources": [
+    {
+      "bytes": 3859564,
+      "origin": "sec_live",
+      "retrieved_at": "2026-11-29T04:16:49.630521+00:00",
+      "role": "companyfacts",
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+    },
+    {
+      "bytes": 164799,
+      "origin": "sec_live",
+      "retrieved_at": "2026-11-29T04:16:49.711682+00:00",
+      "role": "submissions",
+      "sha256": "11b7ed95c9b13eb0900649dc5ca9ff0a2736dd7bce7111761dcacae758ff45ad",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    }
+  ],
+  "selected_periods": [
+    [
+      "Assets",
+      null,
+      "2008-09-27"
+    ],
+    [
+      "Assets",
+      null,
+      "2013-09-28"
+    ],
+    [
+      "Assets",
+      null,
+      "2015-09-26"
+    ],
+    [
+      "Assets",
+      null,
+      "2025-09-27"
+    ],
+    [
+      "Assets",
+      null,
+      "2026-09-26"
+    ],
+    [
+      "NetIncomeLoss",
+      "2007-09-30",
+      "2008-09-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2008-09-28",
+      "2009-06-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2009-03-29",
+      "2009-06-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2008-09-28",
+      "2009-09-26"
+    ],
+    [
+      "NetIncomeLoss",
+      "2022-09-25",
+      "2022-12-31"
+    ],
+    [
+      "NetIncomeLoss",
+      "2022-09-25",
+      "2023-09-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2023-10-01",
+      "2024-03-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2023-12-31",
+      "2024-03-30"
+    ],
+    [
+      "NetIncomeLoss",
+      "2023-10-01",
+      "2024-09-28"
+    ],
+    [
+      "NetIncomeLoss",
+      "2024-09-29",
+      "2025-09-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-09-28",
+      "2025-12-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-09-28",
+      "2026-03-28"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-12-28",
+      "2026-03-28"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-09-28",
+      "2026-06-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2026-03-29",
+      "2026-06-27"
+    ],
+    [
+      "NetIncomeLoss",
+      "2025-09-28",
+      "2026-09-26"
+    ]
+  ]
+}
