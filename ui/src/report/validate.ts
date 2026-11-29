@@ -95,6 +95,11 @@ function date(value: unknown, path: string): string {
   return day;
 }
 
+function dayNumber(day: string): number {
+  // Parse validated calendar dates at UTC midnight so local daylight saving cannot change the count.
+  return Date.parse(`${day}T00:00:00Z`) / 86_400_000;
+}
+
 function time(value: unknown, path: string): string {
   const moment = match(value, path, TIME, "a timestamp with a timezone");
   if (!realDate(moment.slice(0, 10))) fail(path, `is not a real date: ${quote(moment)}`);
@@ -141,7 +146,7 @@ function checkInput(
   oneOf(input.unit, `${path}.unit`, ["USD"]);
   const end = date(input.period_end, `${path}.period_end`);
   // Evidence must belong to the period it is shown under.
-  if (role === "beginning_assets" ? end >= period.start : end !== period.end) {
+  if (role === "beginning_assets" ? dayNumber(period.start) - dayNumber(end) !== 1 : end !== period.end) {
     fail(`${path}.period_end`, `does not belong to the period ${period.start} to ${period.end}`);
   }
   if (income) {
@@ -178,6 +183,13 @@ function checkPeriod(value: unknown, path: string, sourceUrls: Set<string>): Fie
   if (start > end) fail(path, "starts after it ends");
   if (!Number.isInteger(period.period_days) || (period.period_days as number) < 1) {
     fail(`${path}.period_days`, "must be a positive whole number");
+  }
+  const days = dayNumber(end) - dayNumber(start) + 1;
+  if (period.period_days !== days) {
+    fail(`${path}.period_days`, "does not match the inclusive count of its dates");
+  }
+  if (days < ANNUAL_DAYS[0] || days > ANNUAL_DAYS[1]) {
+    fail(path, `must span ${ANNUAL_DAYS.join(" to ")} days for an annual period`);
   }
   codes(period.flags, `${path}.flags`, PERIOD_FLAGS);
   const inputsByRole = new Map<string, string>();

@@ -50,6 +50,10 @@ UI verification (macOS arm64, Node 24.22.3): type check, 89 frontend tests and p
 
 Owner integration decision (2026-11-29): integrate the complete screen through PR #1 into QA after required checks, while preserving PROVISIONAL output and outstanding acceptance items. This is not authorization for Prod promotion, paid calls, or trading.
 
+Subsequent owner release instruction: review completed work, merge through QA and promote to Prod after the required checks. That release instruction supersedes the earlier QA-only integration scope; research acceptance, paid calls and trading remain separate. Free publication is a later hosting step; the [Pages deployment guide](DEPLOYMENT.md) is prepared, with no Cloudflare project or live deployment verified.
+
+Independent UI review (2026-11-29, Linux, Node 24.22.3): tightened import validation to require beginning assets on the day before the annual period and an inclusive day count matching the dates within 350–380 days. Three regression cases reproduced the gaps before the fix. Type checking, all 92 frontend tests and the production build pass. The Python suite passes with 165 passed and 2 retained-response tests skipped (167 total). The earlier macOS screenshots were inspected; a fresh browser run here was unavailable because the Chromium download returned HTTP 403. These checks do not verify the deployment or replace human filing acceptance.
+
 Planned, not built: AI analyst and critic assessments, and anything in the UI beyond reading reports.
 
 Next task: complete the human E1–E8 filing review (spec section 10, item 2), record reviewer, date and findings in `EVALUATION.md`, and confirm backup retention. The metered provider gateway may be developed with simulated callbacks while those acceptance tasks are pending. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.

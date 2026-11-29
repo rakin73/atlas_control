@@ -156,6 +156,36 @@ describe("rejected files", () => {
     ],
     ["a wrong latest period", (r) => (company(r).latest_annual_period_end = null), /listed periods/],
     ["unordered periods", (r) => company(r).periods.reverse(), /ordered/],
+    [
+      "a beginning balance from an older year",
+      (r) => {
+        for (const metric of latest(r).metrics)
+          for (const input of metric.inputs)
+            if (input.role === "beginning_assets") input.period_end = "2000-06-30";
+      },
+      /does not belong/,
+    ],
+    [
+      "a day count that disagrees with its dates",
+      (r) => (latest(r).period_days = 364),
+      /does not match.*dates/,
+    ],
+    [
+      "a period shorter than the annual range",
+      (r) => {
+        const period = latest(r);
+        period.period_start = period.period_end;
+        period.period_days = 1;
+        const previous = new Date(`${period.period_end}T00:00:00Z`);
+        previous.setUTCDate(previous.getUTCDate() - 1);
+        for (const metric of period.metrics)
+          for (const input of metric.inputs) {
+            if (input.role === "net_income") input.period_start = period.period_start;
+            if (input.role === "beginning_assets") input.period_end = previous.toISOString().slice(0, 10);
+          }
+      },
+      /350 to 380 days/,
+    ],
     ["periods removed without reason", (r) => {
       company(r).periods = [];
       company(r).latest_annual_period_end = null;
