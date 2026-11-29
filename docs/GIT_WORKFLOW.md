@@ -2,9 +2,13 @@
 
 ## Current activation status
 
-QA and Prod were created from the existing master baseline on 2026-11-29. The financial-screen PR now targets QA. master is retained to avoid breaking existing clones; it is intended to become a locked legacy branch.
+The repository is **public**, its default branch is **Prod**, and automatic branch deletion is disabled. QA and Prod were created from the original master baseline on 2026-11-29. The financial-screen PR targets QA; master is retained as a read-only legacy branch.
 
-**Server protections are NOT active.** GitHub's rulesets endpoint returned: "Upgrade to GitHub Pro or make this repository public to enable this feature." The connector also lacks branch-protection administration access. This configuration and CI cannot block direct pushes until the owner enables the required protections. Keep the repository private. Making it public temporarily and private again does not retain private-repository protection entitlement.
+**Server protections are active.** QA and Prod require pull requests, the GitHub Actions check `Atlas PR checks`, branches up to date before merging, and resolved conversations. Admin enforcement is enabled; force pushes and branch deletions are blocked. master is locked with admin enforcement. These are classic branch protections, so an empty rulesets list does not mean protection is absent.
+
+Verification on 2026-11-29: the owner's authenticated GitHub read-back confirmed the full protection settings. Independent connector reads confirmed public visibility, default Prod, all three branches protected, and the required QA/Prod check applying to everyone and bound to GitHub Actions (app 15368). The connector cannot read the complete administration-only protection endpoint. No destructive direct-push test was attempted.
+
+Public visibility covers all branches, commits, PRs and public CI logs; public readers do not receive write access. Do not switch back to private on GitHub Free and assume protection will continue: private-repository protection requires an eligible paid plan. No visibility change is needed for normal development.
 
 ## Daily work
 
@@ -30,7 +34,7 @@ If QA is not yet local, use `git switch --track origin/QA` once instead of `git 
 
 Prod and QA are source branches, not deployed environments. A Prod merge does not deploy or enable trading.
 
-## Planned enforcement
+## Active branch controls
 
 | Branch | Direct push | PR source | Required check |
 |---|---|---|---|
@@ -44,11 +48,11 @@ The routing check validates GitHub event metadata; it is not a substitute for br
 
 GitHub protection operates server-side and applies to pushes from every computer and client. It cannot distinguish a web Merge click from an authorized `gh pr merge` API request. Both merge a PR; neither is a direct `git push`.
 
-## Activate after private-repository protection is available
+## Owner administration and verification
 
-The commands below require the official GitHub CLI signed into Rakin's account with repository administration rights. Do not paste any credentials into chat. This changes settings only; it does not buy a plan or change visibility.
+Initial activation is complete. The commands below are a recovery/reference procedure for the repository owner, not a daily development step. They require the official GitHub CLI signed into Rakin's account with repository administration rights. Do not paste credentials into chat. These commands do not buy a plan or change visibility.
 
-Bootstrap order:
+Provisioning order (already completed):
 1. Merge the workflow PR into QA and confirm the named CI check passes.
 2. Promote only those setup changes through a QA-to-Prod PR, with checks passing.
 3. Apply protection to Prod and QA; verify it.
@@ -76,7 +80,7 @@ git fetch origin
 git remote set-head origin -a
 ```
 
-Confirm `lock_branch.enabled=true` and admin enforcement on master, default branch Prod, and private visibility. No branches are deleted. Do not claim activation until these reads agree. If any command fails, preserve and report the partial state; do not disable an existing protection to get past the error.
+Confirm `lock_branch.enabled=true` and admin enforcement on master, default branch Prod, and public visibility. No branches are deleted. Do not claim a recovery succeeded until these reads agree. If any command fails, preserve and report the partial state; do not disable an existing protection to get past the error.
 
 ## CI and limitations
 
@@ -88,3 +92,18 @@ References:
 - https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
 - https://docs.github.com/en/rest/branches/branch-protection#update-branch-protection
 - https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
+
+## Secret scanning administration
+
+At the last owner-admin read-back on 2026-11-29, GitHub secret scanning and secret-scanning push protection were disabled. Branch protection does not replace either feature. The current connector cannot change repository security settings.
+
+The owner can enable the two features with the GitHub CLI, then read back the state:
+
+```bash
+gh api --method PATCH repos/rakin73/atlas_control --input - <<'JSON'
+{"security_and_analysis":{"secret_scanning":{"status":"enabled"},"secret_scanning_push_protection":{"status":"enabled"}}}
+JSON
+gh api repos/rakin73/atlas_control --jq '.security_and_analysis | {secret_scanning, secret_scanning_push_protection}'
+```
+
+Confirm both statuses are `enabled`; if GitHub refuses or reports a prerequisite, stop and inspect that response. Do not create a token, add secrets to the repository, or change visibility to work around an error. Activation must be confirmed through owner-admin access; documentation alone is not proof.
