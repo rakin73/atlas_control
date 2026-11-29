@@ -32,7 +32,7 @@ If QA is not yet local, use `git switch --track origin/QA` once instead of `git 
 6. Use **Create a merge commit** for promotion. This preserves ancestry between long-lived branches. Do not squash or rebase QA-to-Prod promotions.
 7. After a promotion, synchronize Prod back into QA with a PR if needed before the next promotion; do not push a local merge directly.
 
-Prod and QA are source branches, not deployed environments. A Prod merge does not deploy or enable trading.
+Prod and QA are source branches. The static UI now has a separate Cloudflare Workers publisher: if its connected production branch is Prod and automatic builds are enabled, a Prod merge triggers a UI deployment. Verify those account settings before relying on them; see [the deployment record](WORKERS_DEPLOYMENT.md). No merge enables trading or runs Python/AI agents online.
 
 ## Active branch controls
 

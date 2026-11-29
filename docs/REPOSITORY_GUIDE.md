@@ -1,6 +1,6 @@
 # Working on Atlas in VS Code
 
-Atlas contains an offline investment-research baseline and a synthetic paper workflow with explicit local approvals. A Prod merge updates the release source. It does not deploy a service or enable trading. Financial-screen reports remain provisional until their evidence acceptance is complete. See the [current state](CURRENT_STATE.md), [acceptance packet](FINANCIAL_SCREEN_ACCEPTANCE.md) and [technical Git policy](GIT_WORKFLOW.md).
+Atlas contains an offline investment-research baseline and a synthetic paper workflow with explicit local approvals. A Prod merge updates release source and can trigger the separate Cloudflare static-UI build when its production branch/automatic-build settings are configured; see [deployment](WORKERS_DEPLOYMENT.md). It never enables trading. Financial-screen reports remain provisional until their evidence acceptance is complete. See the [current state](CURRENT_STATE.md), [acceptance packet](FINANCIAL_SCREEN_ACCEPTANCE.md) and [technical Git policy](GIT_WORKFLOW.md).
 
 | Branch | What it is for |
 |---|---|

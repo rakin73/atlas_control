@@ -8,6 +8,10 @@ An approval-controlled, synthetic paper demonstration integrated with a fixed ve
 
 **Working on this repository?** Start with the [VS Code and GitHub workflow guide](docs/REPOSITORY_GUIDE.md).
 
+**Published dashboard:** <https://atlascontrol.rakin73.workers.dev/>. Current hosting settings are in [the Workers deployment record](docs/WORKERS_DEPLOYMENT.md). The Python engine stays local.
+
+**Next engineering baseline:** [the simulated research gateway](docs/RESEARCH_GATEWAY.md) bounds fixture requests and records usage/cost receipts over the existing journal. The offline demo uses it; no real AI provider is connected.
+
 ## What's new
 
 - Reuses actual upstream assessment, portfolio construction, order sizing, risk limits, spread/commission modeling, and the in-memory simulated broker.
