@@ -47,7 +47,7 @@ Open <http://127.0.0.1:4173>. Both servers listen on this computer only, and sto
 
 Python is not needed to view the example reports.
 
-For the later static release, see the [Cloudflare Pages Free deployment guide](../docs/DEPLOYMENT.md): exact build settings, QA previews, release checks and rollback. No site has been deployed by this setup.
+The static dashboard is published at <https://atlascontrol.rakin73.workers.dev/>. See the [Workers deployment record](../docs/WORKERS_DEPLOYMENT.md) for the actual build and deploy commands. Local dev/preview commands do not publish a site. The older Pages guide is an alternative plan.
 
 ## What you see
 

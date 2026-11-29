@@ -15,6 +15,10 @@ Implemented: a React + TypeScript read-only dashboard under `ui/` over the scree
 
 Planned, not built: AI analyst and critic assessments, which depend on a metered provider gateway and separately authorized paid use. The dashboard does not complete any acceptance item below.
 
+## Gateway and published dashboard
+
+The synthetic demonstration now uses [the bounded simulated research gateway](RESEARCH_GATEWAY.md). It records usage/cost receipts and preserves exact cache and uncertain-cost behavior. No vendor adapter or UI backend is connected. The public React dashboard is hosted as Workers static assets; use [WORKERS_DEPLOYMENT.md](WORKERS_DEPLOYMENT.md), not the older Pages plan. The financial reports remain provisional.
+
 ## Next task
 
 Keep the reports provisional. QA integration is authorized; final research acceptance remains pending. A human reviewer must check E1–E8 against the cited original filings, independently recalculate the available ratios, and record the reviewer, date and any discrepancies in `docs/EVALUATION.md` through a feature PR into QA. Resolve discrepancies before acceptance.
