@@ -45,3 +45,5 @@ Screen gaps:
 Next task: owner checks examples E1–E8 against the cited filings (spec section 10, item 2), records who, when and any discrepancy in `EVALUATION.md`, and makes a backup. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
 
 No live market feed, broker, scheduler, deployed service or investment-performance evidence exists in this release. Do not use the full upstream application as if Atlas's controls apply to it.
+
+Independent AI-assisted review (2026-11-28): see [FINANCIAL_SCREEN_REVIEW.md](FINANCIAL_SCREEN_REVIEW.md). Linux run discovered 162 tests: 160 passed and 2 skipped because full retained responses were absent. Selected worked-example figures were cross-checked against SEC filing documents and available ratios independently recalculated. This does not fulfill the specification's human acceptance check or confirm the owner's backup. Reports remain provisional. The backup restore example now refuses an existing destination before copying.

@@ -123,3 +123,5 @@ Not verified: any figure against the filing documents; any company beyond these 
 ## Next engineering gate
 
 Human verification of the deterministic financial-screen baseline against filings should precede live multi-agent evaluation. Before any paid research, every billing path must pass through a bounded gateway with provider usage records and reconciliation. Before any real broker, authenticated owner approvals must bind the exact executable proposal, and the integration must handle changed quotes, stale evidence, partial fills and uncertain submission outcomes.
+
+Independent AI-assisted review (2026-11-28): see [FINANCIAL_SCREEN_REVIEW.md](FINANCIAL_SCREEN_REVIEW.md). Linux run discovered 162 tests: 160 passed and 2 skipped because full retained responses were absent. Selected worked-example figures were cross-checked against SEC filing documents and available ratios independently recalculated. This does not fulfill the specification's human acceptance check or confirm the owner's backup. Reports remain provisional. The backup restore example now refuses an existing destination before copying.

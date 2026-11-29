@@ -42,9 +42,13 @@ The pinned response hashes are also recorded in Git (`tests/fixtures/sec_real/*/
 Restore into a **new** folder so nothing is overwritten, verify it, then point commands at it with `--store`:
 
 ```bash
-test ! -e runs/snapshots-restored && mkdir -p runs/snapshots-restored
-cp -Rp "$BACKUP/store/." runs/snapshots-restored/
-(cd runs/snapshots-restored && shasum -a 256 -c "$BACKUP/manifest.sha256")
+if test -e runs/snapshots-restored; then
+  echo "Restore destination already exists; choose a new folder. Nothing copied." >&2
+else
+  mkdir -p runs/snapshots-restored &&
+    cp -Rp "$BACKUP/store/." runs/snapshots-restored/ &&
+    (cd runs/snapshots-restored && shasum -a 256 -c "$BACKUP/manifest.sha256")
+fi
 ```
 
 If `runs/snapshots` is missing entirely, you may use that name instead.
