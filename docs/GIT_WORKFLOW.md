@@ -86,7 +86,7 @@ Confirm `lock_branch.enabled=true` and admin enforcement on master, default bran
 
 The workflow runs on PRs targeting QA, Prod and legacy master, including base-branch edits. The route check rejects master and direct feature-to-Prod PRs. Official actions are pinned to observed immutable commit SHAs, checkout credentials are not persisted, and the job has read-only repository permissions. There is no `pull_request_target` execution or secret use.
 
-Setup downloads public Python dependencies and the pinned upstream source, then executes the existing offline tests and synthetic demo. It makes no paid research or broker calls. The full retained SEC responses are not in Git, so their existing tests skip on GitHub. Actions availability, account minutes and first-run settings may affect CI; no extra spending is authorized by this document.
+Setup downloads public Python dependencies and the pinned upstream source, then executes the existing offline tests and synthetic demo. The same job then installs the locked npm packages without install scripts and type-checks, tests and builds the UI. It makes no paid research or broker calls. The full retained SEC responses are not in Git, so their existing tests skip on GitHub. Actions availability, account minutes and first-run settings may affect CI; no extra spending is authorized by this document.
 
 References:
 - https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches

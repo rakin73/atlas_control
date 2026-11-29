@@ -71,6 +71,8 @@ git diff --check
 git status --short
 ```
 
+For changes to the [research dashboard](../ui/README.md) or the report format, also run `npm ci && npm run check` in `ui/` with Node 24.
+
 Once checks pass, stage explicit paths. This example stages only the README. In VS Code, the **+** next to an individual intended file stages that file.
 
 ```bash

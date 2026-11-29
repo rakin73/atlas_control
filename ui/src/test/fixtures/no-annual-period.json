@@ -1,0 +1,59 @@
+{
+  "as_of": "2024-01-01T00:00:00+00:00",
+  "companies": [
+    {
+      "cik": "9999999999",
+      "entity_name": "INVENTED CO",
+      "exchange": null,
+      "identity_observed_at": "2026-01-15T12:00:00+00:00",
+      "latest_annual_period_end": null,
+      "observed_by_as_of": false,
+      "periods": [],
+      "reasons": [
+        "NO_ELIGIBLE_ANNUAL_PERIOD"
+      ],
+      "snapshot_hash": "8f669a0b2562c4829695370bf1a40ee2a11058b7088312c684e81099c4d3a18f",
+      "sources": [
+        {
+          "origin": "fixture",
+          "retrieved_at": "2026-01-15T12:00:00+00:00",
+          "role": "companyfacts",
+          "sha256": "ce6b91912494fd62a6a3bf53948c77979c27575e81696bd6db777a74d613f264",
+          "url": "fixture://companyfacts"
+        },
+        {
+          "origin": "fixture",
+          "retrieved_at": "2026-01-15T12:00:00+00:00",
+          "role": "submissions",
+          "sha256": "21eedc058dd49ccf2090acf5c976dcab184452d70159d95852ed3ff9790f7645",
+          "url": "fixture://submissions"
+        }
+      ],
+      "ticker": "INVT",
+      "warnings": [
+        "RECONSTRUCTED_FROM_LATER_RETRIEVAL",
+        "NOT_LIVE_SOURCE"
+      ]
+    }
+  ],
+  "configuration": {
+    "annual_period_days": [
+      350,
+      380
+    ],
+    "eligible_forms": [
+      "10-K",
+      "10-K/A"
+    ],
+    "stale_after_months": 15
+  },
+  "notices": [
+    "Research data-quality baseline. Not investment advice; no recommendation, score or ranking.",
+    "Not evidence of investment performance, and not point-in-time data.",
+    "Company names, ticker and exchange are as reported at retrieval, not historical.",
+    "NetIncomeLoss is generally the amount attributable to the parent, while Assets is consolidated. With material noncontrolling interests, NetIncomeLoss / average Assets mixes the two."
+  ],
+  "provisional_reason": "Inputs and results have not been checked against the original filings.",
+  "report_status": "PROVISIONAL",
+  "spec_version": "atlas-screen-spec-0.2"
+}

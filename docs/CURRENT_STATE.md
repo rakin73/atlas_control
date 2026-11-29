@@ -44,7 +44,13 @@ Screen gaps:
 - No older consistent alternative for inconsistent inputs, and no acceptance-time tie-break (owner decisions).
 - Every historical period is flagged stale by the 15-month heuristic; use the company-level latest-period warning for freshness.
 
+Research dashboard (`ui/`, React + TypeScript + Vite; issue #14, 2026-11-29): a localhost, read-only viewer for screen spec 0.2 JSON. It shows the committed Microsoft and Apple example reports, opens other reports through a file picker after structural validation, and traces each result to its inputs, accessions, anchors, hashes and URLs. It recalculates no financial value, cannot verify an imported file's values or origin, stores and uploads nothing, and has no AI assessment, approvals, trading, live retrieval or deployment. Setup, limits and Node 24 requirement: `ui/README.md`.
+
+UI verification (macOS arm64, Node 24.22.3): type check, 89 frontend tests and production build pass; 14 deliberately planted defects were each caught. Dev and production builds were exercised in Chrome 158 at 1280, 390 and 320 px, light and (except 320 px) dark, with no horizontal overflow, axe violations, console errors or requests beyond localhost. Keyboard focus order and movement between results and evidence were checked in that browser run. Screen readers, physical phones, Safari, Firefox and Windows are untested. The Python suite ran 167 tests including two new UI-fixture contract tests: 165 passed and 2 retained-response checks were skipped because that worktree has no full responses.
+
 Owner integration decision (2026-11-29): integrate the complete screen through PR #1 into QA after required checks, while preserving PROVISIONAL output and outstanding acceptance items. This is not authorization for Prod promotion, paid calls, or trading.
+
+Planned, not built: AI analyst and critic assessments, and anything in the UI beyond reading reports.
 
 Next task: complete the human E1–E8 filing review (spec section 10, item 2), record reviewer, date and findings in `EVALUATION.md`, and confirm backup retention. The metered provider gateway may be developed with simulated callbacks while those acceptance tasks are pending. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
 

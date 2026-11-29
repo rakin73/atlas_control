@@ -4,6 +4,8 @@ An approval-controlled, synthetic paper demonstration integrated with a fixed ve
 
 **This release has no live market feed, real AI inference, brokerage connection, or performance claim.** Optional SEC filing retrieval is described below and is off by default. Its two invented instruments and prices make failures reproducible. The simulated operator used by the one-command demonstration is visibly labeled. Manual commands require a separate approval.
 
+**See the research reports in your browser:** [Atlas Research Desk setup and start commands](ui/README.md). A local, read-only React app showing the Microsoft and Apple screen reports and the evidence behind each figure. It needs Node 24.
+
 **Working on this repository?** Start with the [VS Code and GitHub workflow guide](docs/REPOSITORY_GUIDE.md).
 
 ## What's new
@@ -125,6 +127,8 @@ python screen_report.py \
   --snapshot d8672f42114703fef5ca444c027c95fa6506ee568f5a893fc822909ebbe81465 \
   --as-of 2026-11-29T04:30:00+00:00 --format markdown
 ```
+
+To browse a report with its evidence, use the [research dashboard](ui/README.md#open-your-own-report).
 
 Use `--format json` (default) for the full record, `--stale-months` to change the 15-month staleness heuristic, and `--store` for another snapshot folder. The pinned snapshots are not in Git; without them, tests use compact extracts and the committed example reports. See [backup and restore](docs/BACKUP.md).
 
