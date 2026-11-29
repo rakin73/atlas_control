@@ -26,6 +26,8 @@ Snapshot limitations:
 - Each snapshot is compared with its own raw bytes only; changes between retrievals are preserved but not reported.
 - Full responses and snapshots live only under ignored `runs/`; hashes do not prove origin and local files can be rewritten.
 
-Next task: write the deterministic financial-screen specification for owner review, before any code or results: universe, metrics and concepts, annual or trailing periods, fourth-quarter derivation, which filing forms may supply values, handling of unknown or reconstructed data, and the comparison baseline. Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
+Financial screen: specified in `docs/FINANCIAL_SCREEN_SPEC.md` (version 0.1, draft for owner review, 2026-11-28). Not implemented. Its worked examples are computed from raw rows and not yet checked against filing documents.
+
+Next task: owner reviews the specification and its open questions; then implement it as a separate offline module with its acceptance and failure tests (gaps listed in spec section 11). Preserve the approval boundary and implement a single metered provider gateway before any paid research. See `NEXT_STEPS.md`.
 
 No live market feed, broker, scheduler, deployed service or investment-performance evidence exists in this release. Do not use the full upstream application as if Atlas's controls apply to it.
