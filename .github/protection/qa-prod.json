@@ -1,8 +1,12 @@
 {
   "required_status_checks": {
     "strict": true,
-    "contexts": [
-      "Atlas PR checks"
+    "contexts": [],
+    "checks": [
+      {
+        "context": "Atlas PR checks",
+        "app_id": 15368
+      }
     ]
   },
   "enforce_admins": true,
